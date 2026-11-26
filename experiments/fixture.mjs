@@ -69,11 +69,14 @@ class FixtureModel extends LlmAdapter {
       const text = results.flatMap(result => result.content).map(block => block.text ?? '').join('\n')
       return yield* say(text.includes('MID_FACT_42') ? 'MID_FACT_42' : 'MID_FACT_MISSING')
     }
+    const webInput = messages.findLastIndex(message => message.role === 'user'
+      && message.content.some(block => block.type === 'text' && block.text.includes('fixture web evidence')))
+    const lastTool = messages.findLastIndex(message => message.role === 'tool')
+    if (webInput > lastTool) return yield* call('web_fetch', { url: fixturePage })
     if (last) {
       const text = last.content.filter(block => block.type === 'text').map(block => block.text).join('\n')
       return yield* say(last.isError ? 'Fixture tool returned an error: ' + text : 'Fixture answer:\n' + text)
     }
-    if (prompt.includes('fixture web evidence')) return yield* call('web_fetch', { url: fixturePage })
     if (prompt.includes('fixture evidence') && names.has('fixture_evidence')) return yield* call('fixture_evidence', {})
     if (prompt.includes('fixture research') && names.has('parallel_research')) {
       return yield* call('parallel_research', {

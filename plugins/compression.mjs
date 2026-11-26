@@ -47,25 +47,33 @@ export function expandRepeatedLines(text) {
   return original.join('')
 }
 
-export function apply(ctx, config = {}) {
-  if (config.enabled !== true) return
-  const strategy = config.strategy ?? 'deduplicate'
-  const project = strategy === 'truncate'
-    ? text => compressToolText(text, config.maxCharacters ?? 1800)
-    : compactRepeatedLines
+export function mountCompression(ctx, config, selectStrategy, onResult) {
   const tools = new Set(config.tools ?? ['web_fetch'])
   ctx.on('tools/post-execute', async (execution, result, next) => {
+    const sessionId = execution.agent?.session.id
+    const strategy = selectStrategy(sessionId)
     const decision = await next()
     if (!tools.has(execution.name) || decision.kind !== 'accept' || decision.value !== undefined || result.isError) return decision
     const original = decision.content ?? result.content
-    const content = original.map(block => block.type !== 'text' ? block : {
-      ...block, text: project(block.text),
+    const content = strategy === 'off' ? original : original.map(block => block.type !== 'text' ? block : {
+      ...block, text: strategy === 'truncate'
+        ? compressToolText(block.text, config.maxCharacters ?? 1800)
+        : compactRepeatedLines(block.text),
     })
     const count = blocks => blocks.reduce((sum, block) => sum + (block.type === 'text' ? Array.from(block.text).length : 0), 0)
     const before = count(original)
     const after = count(content)
+    const fields = { sessionId, callId: execution.callId, tool: execution.name, strategy, beforeCharacters: before, afterCharacters: after }
+    if (onResult) {
+      const containsFact = blocks => blocks.some(block => block.type === 'text' && block.text.includes('MID_FACT_42'))
+      onResult({ ...fields, middleFact: containsFact(original) ? containsFact(content) : null })
+    }
     if (after === before) return decision
-    record('compression/applied', { sessionId: execution.agent?.session.id, callId: execution.callId, tool: execution.name, strategy, beforeCharacters: before, afterCharacters: after })
+    record('compression/applied', fields)
     return { ...decision, content }
   }, { global: true })
+}
+
+export function apply(ctx, config = {}) {
+  if (config.enabled === true) mountCompression(ctx, config, () => config.strategy ?? 'deduplicate')
 }

@@ -70,6 +70,10 @@ pwsh -NoProfile -File .\scripts\run-internship.ps1 -Compression -Research -DumpC
 
 可以给以上任一启动命令加上 `-Fixture`，在 Web 新会话发送 `fixture web evidence`，用固定网页测试开关。三种模式依次可看到原始重复正文、重复次数标记、以及中段省略标记。两种压缩生效时，终端的 `compression/applied` 记录会打印策略名和压缩前后字符数。
 
+### DSH Chat 中的 B2 压缩开关
+
+Windows 下双击仓库根目录的 [start-b2-demo.cmd](start-b2-demo.cmd)，启动 DSH 原生 Web 并打开默认浏览器。在 Chat 的输入框工具栏点选「关闭」「去重」或「截断」，再点「运行样例」。Chat 显示这次的工具正文，B2 控件显示字符数和中间事实是否保留，Trajectory 和启动窗口保留原有执行记录。切换影响当前会话下一次网页读取。演示使用固定网页与测试模型，无需 API Key。
+
 ```mermaid
 flowchart LR
   Web["DSH Web / headless"] --> Loop["原生 Agent loop"]
