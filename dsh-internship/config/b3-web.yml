@@ -1,0 +1,3 @@
+- insert:
+    - id: internship-b3-web
+      name: ../plugins/b3-web/index.js

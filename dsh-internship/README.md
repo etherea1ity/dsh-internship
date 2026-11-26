@@ -76,6 +76,8 @@ Windows 下双击仓库根目录的 [start-b2-demo.cmd](start-b2-demo.cmd)，启
 
 点「固定任务（12）」进入 B2 评测总览，可查看关闭、连续行去重、首尾截断的严格通过数、平均输入 token、缓存命中率和逐题判分。点问题展开三种策略的实际回答、逐题用量和真实 DSH 运行轨迹。总览沿用两轮已保存的配对实验，截断原配对的关闭组也可在详情核对。点「重跑此题的三种策略」会用 DeepSeek 在同一题上独立执行三种策略，详情随后显示本次结果。复跑前可用 `python experiments/prepare.py` 准备固定输入。离线验收可显式执行 `node scripts/start-b2-web.mjs --fixture`。
 
+同一个启动入口也提供「B3 研究实验」。在 DSH 中可切换「三题对照」「并行轨迹」「人工审纲」和「自动复核」，查看已保存的三组模型实测、逐题回答与引文抽查，以及两个选做功能的事件记录。
+
 ```mermaid
 flowchart LR
   Web["DSH Web / headless"] --> Loop["原生 Agent loop"]

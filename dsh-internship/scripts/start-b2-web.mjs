@@ -19,7 +19,8 @@ if (fixture) {
   if (existsSync(environment)) process.loadEnvFile(environment)
 }
 const cli = ['--import', 'tsx/esm', 'apps/cli/src/bin.ts', '--profile', 'web']
-for (const patch of ['internship', ...(fixture ? ['fixture'] : []), 'b2-web']) {
+const overlays = fixture ? ['fixture', 'b2-web'] : ['b2-web', 'b3-web']
+for (const patch of ['internship', ...overlays]) {
   cli.push('--patch', join(root, 'config', patch + '.yml'))
 }
 cli.push('--host', '127.0.0.1', '--port', '0')
