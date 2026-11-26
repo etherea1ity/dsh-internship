@@ -74,7 +74,7 @@ pwsh -NoProfile -File .\scripts\run-internship.ps1 -Compression -Research -DumpC
 
 Windows 下双击仓库根目录的 [start-b2-demo.cmd](start-b2-demo.cmd)，启动 DSH 原生 Web，使用已配置的 DeepSeek 模型进行正常对话。在 Chat 的输入框工具栏点选「关闭」「去重」或「截断」，切换会影响当前会话下一次 `web_fetch` 读取。
 
-点「固定任务（12）」可逐题查看已保存的两种策略对照、实际回答、输入 token、缓存命中 token 和严格通过结果。点「重跑这一题」会使用同一正式评测脚本和 DeepSeek 模型独立运行开关两组。复跑需要用 `python experiments/prepare.py` 准备固定输入。离线验收可显式执行 `node scripts/start-b2-web.mjs --fixture`。
+点「固定任务（12）」进入 B2 评测总览，可查看关闭、连续行去重、首尾截断的严格通过数、平均输入 token、缓存命中率和逐题判分。点问题展开三种策略的实际回答、逐题用量和真实 DSH 运行轨迹。总览沿用两轮已保存的配对实验，截断原配对的关闭组也可在详情核对。点「重跑此题的三种策略」会用 DeepSeek 在同一题上独立执行三种策略，详情随后显示本次结果。复跑前可用 `python experiments/prepare.py` 准备固定输入。离线验收可显式执行 `node scripts/start-b2-web.mjs --fixture`。
 
 ```mermaid
 flowchart LR
@@ -130,6 +130,7 @@ python experiments/prepare.py
 node scripts/run-evaluation.mjs --list
 node scripts/run-evaluation.mjs compression-dedup
 node scripts/run-evaluation.mjs compression   # 首轮截断基线
+node scripts/run-evaluation.mjs compression-three stress-number
 node scripts/run-evaluation.mjs research-budget cloud-finance
 node scripts/run-evaluation.mjs research-budget drb-17 drb-70
 node scripts/run-evaluation.mjs research-native

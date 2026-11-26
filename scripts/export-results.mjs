@@ -4,6 +4,7 @@ import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { compactRepeatedLines, compressToolText, expandRepeatedLines } from '../plugins/compression.mjs'
+import { readBenchmarkTrace, readTraceEvents } from '../plugins/b2-web/trace.js'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const read = file => JSON.parse(readFileSync(file, 'utf8'))
@@ -86,17 +87,18 @@ const losses = ['stress-number', 'stress-footnote'].map(id => {
     dedupRetained: deduplicated === null ? null : deduplicated.includes(originalLine),
   }
 })
-const compressionRows = rows => rows.map(row => ({
+const compressionRows = run => run.rows.map(row => ({
   id: row.id, category: row.category, condition: row.condition, passed: row.passed, score: row.score,
   promptTokens: row.answer?.promptTokens ?? null, cacheRead: row.answer?.cacheRead ?? null,
   uncachedInput: row.answer?.uncachedInput ?? null,
   compression: row.first.compression, answer: row.answer?.text ?? '',
+  trace: readBenchmarkTrace(run.directory, row),
 }))
 const reviewFile = join(artifacts, 'b2-fact-audit.json')
 const review = existsSync(reviewFile) ? read(reviewFile) : []
 const revision = dedup ? {
   off: conditions(dedup.rows, 'off'), on: conditions(dedup.rows, 'on'),
-  rows: compressionRows(dedup.rows).map(row => {
+  rows: compressionRows(dedup).map(row => {
     const hash = createHash('sha256').update(row.answer).digest('hex')
     const rating = review.find(item => item.id === row.id && item.condition === row.condition && item.answerSha256 === hash)
     return { ...row, factCorrect: rating?.correct ?? null }
@@ -153,7 +155,7 @@ const native = nativeRun ? {
 } : (existsSync(archivedResults) ? read(archivedResults).b3.native : null)
 const authPath = join(artifacts, 'citation-audit.json')
 const audits = existsSync(authPath) ? read(authPath) : []
-const result = { a, b2: { ...cells, losses, rows: compressionRows(compression.rows), revision },
+const result = { a, b2: { ...cells, losses, rows: compressionRows(compression), revision },
   b3: { rows: researchRows, timeline, audits, budget, native }, provenance: compression.provenance }
 if (demoOnly) {
   writeFileSync(join(local, 'demo-results.json'), JSON.stringify(result, null, 2) + '\n')
@@ -163,18 +165,13 @@ if (demoOnly) {
 writeFileSync(join(artifacts, 'experiment-results.json'), JSON.stringify(result, null, 2) + '\n')
 const tableNumber = value => Number.isFinite(value) ? Math.round(value).toLocaleString('en-US') : '—'
 const rate = (value, places = 1) => Number.isFinite(value) ? (value * 100).toFixed(places) + '%' : '—'
-const tracePrefix = 'DSH_TRACE '
-function traceEvents(directory, label) {
-  return readFileSync(join(directory, label + '.stderr.log'), 'utf8').split(/\r?\n/u)
-    .filter(line => line.startsWith(tracePrefix)).map(line => JSON.parse(line.slice(tracePrefix.length)))
-}
 function writeTrace(name, events) {
   writeFileSync(join(artifacts, name + '.trace.jsonl'), events.map(event => JSON.stringify(event)).join('\n') + '\n')
 }
-if (research) writeTrace('b3-cloud', traceEvents(research.directory, 'cloud-finance-parallel')
+if (research) writeTrace('b3-cloud', readTraceEvents(research.directory, 'cloud-finance-parallel')
   .filter(event => event.event.startsWith('research/') || ['tools/execute', 'turn/start', 'turn/end'].includes(event.event)))
 if (nativeRun) writeTrace('b3-native', nativeRun.rows.flatMap(({ id }) =>
-  traceEvents(nativeRun.directory, id + '-native')
+    readTraceEvents(nativeRun.directory, id + '-native')
     .filter(event => ['turn/start', 'tools/execute', 'tool/result', 'model/usage', 'turn/end'].includes(event.event))
     .map(event => ({ case: id, ...event }))))
 const row = (label, stats) => '| ' + [label, tableNumber(stats.averagePromptTokens), tableNumber(stats.averageCacheReadTokens),

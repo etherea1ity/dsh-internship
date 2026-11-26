@@ -13,8 +13,8 @@ if (suite === '--list') {
   for (const key of ['compression', 'research']) console.log(key + ': ' + input[key].map(item => item.id).join(', '))
   process.exit(0)
 }
-if (!['compression', 'compression-dedup', 'research-budget', 'research-native'].includes(suite)) {
-  throw new Error('Run with compression-dedup, compression, research-budget, research-native [case IDs], or --list.')
+if (!['compression', 'compression-dedup', 'compression-three', 'research-budget', 'research-native'].includes(suite)) {
+  throw new Error('Run with compression-dedup, compression, compression-three, research-budget, research-native [case IDs], or --list.')
 }
 
 const output = join(root, '.local', 'benchmark-' + new Date().toISOString().replaceAll(':', '-'))
@@ -113,13 +113,17 @@ function scoreAnswer(text, item) {
 
 for (const [index, item] of cases.entries()) {
   if (selected.length && !selected.includes(item.id)) continue
-  const conditions = isCompression ? ['off', 'on'] : suite === 'research-native' ? ['native'] : ['single', 'parallel']
-  if (index % 2 === 1) conditions.reverse()
+  const three = suite === 'compression-three'
+  const conditions = three ? ['off', 'deduplicate', 'truncate']
+    : isCompression ? ['off', 'on'] : suite === 'research-native' ? ['native'] : ['single', 'parallel']
+  if (three) conditions.push(...conditions.splice(0, index % conditions.length))
+  else if (index % 2 === 1) conditions.reverse()
   for (const condition of conditions) {
     const label = item.id + '-' + condition
     if (isCompression) {
-      const overlay = suite === 'compression' ? 'compression-truncation' : 'compression-evaluation'
-      const patches = ['internship', 'evaluation', ...(condition === 'on' ? ['compression', overlay] : [])]
+      const truncate = three ? condition === 'truncate' : suite === 'compression'
+      const overlay = truncate ? 'compression-truncation' : 'compression-evaluation'
+      const patches = ['internship', 'evaluation', ...(condition === 'off' ? [] : ['compression', overlay])]
       const first = run(label + '-seed', patches,
         'Call replay_document once with ID ' + item.id + '. Reply READY only after the tool returns.')
       const answer = first.success && first.completedRead ? run(label, patches,

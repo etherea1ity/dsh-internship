@@ -250,7 +250,74 @@
         "cacheRead": 14592,
         "uncachedInput": 160,
         "compression": [],
-        "answer": "49.1"
+        "answer": "49.1",
+        "trace": {
+          "seed": {
+            "sessionId": "session-d36875df-02b4-4ccb-b40f-d6579bcfedca",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1514,
+                "inputTokens": 9500,
+                "cacheReadTokens": 3200,
+                "cacheWriteTokens": 0,
+                "outputTokens": 43
+              },
+              {
+                "event": "tool/call",
+                "ms": 1515,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1516,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tool/result",
+                "ms": 1524,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 2857,
+                "inputTokens": 2031,
+                "cacheReadTokens": 12672,
+                "cacheWriteTokens": 0,
+                "outputTokens": 3
+              },
+              {
+                "event": "turn/end",
+                "ms": 2858
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-d36875df-02b4-4ccb-b40f-d6579bcfedca",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1489,
+                "inputTokens": 160,
+                "cacheReadTokens": 14592,
+                "cacheWriteTokens": 0,
+                "outputTokens": 29
+              },
+              {
+                "event": "turn/end",
+                "ms": 1490
+              }
+            ]
+          }
+        }
       },
       {
         "id": "msft-1",
@@ -272,7 +339,81 @@
             "afterCharacters": 1800
           }
         ],
-        "answer": "49.1"
+        "answer": "49.1",
+        "trace": {
+          "seed": {
+            "sessionId": "session-161b14e4-7337-482b-b0be-afd860f8da5d",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1540,
+                "inputTokens": 156,
+                "cacheReadTokens": 12544,
+                "cacheWriteTokens": 0,
+                "outputTokens": 74
+              },
+              {
+                "event": "tool/call",
+                "ms": 1542,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1544,
+                "tool": "replay_document"
+              },
+              {
+                "event": "compression/applied",
+                "ms": 1556,
+                "tool": "replay_document",
+                "beforeCharacters": 3143,
+                "afterCharacters": 1800
+              },
+              {
+                "event": "tool/result",
+                "ms": 1558,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 3214,
+                "inputTokens": 1196,
+                "cacheReadTokens": 12672,
+                "cacheWriteTokens": 0,
+                "outputTokens": 3
+              },
+              {
+                "event": "turn/end",
+                "ms": 3216
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-161b14e4-7337-482b-b0be-afd860f8da5d",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1399,
+                "inputTokens": 221,
+                "cacheReadTokens": 13696,
+                "cacheWriteTokens": 0,
+                "outputTokens": 36
+              },
+              {
+                "event": "turn/end",
+                "ms": 1401
+              }
+            ]
+          }
+        }
       },
       {
         "id": "msft-2",
@@ -294,7 +435,81 @@
             "afterCharacters": 1800
           }
         ],
-        "answer": "文档中没有该数据，无法给出百分比。"
+        "answer": "文档中没有该数据，无法给出百分比。",
+        "trace": {
+          "seed": {
+            "sessionId": "session-9e25b6f3-57a1-48ee-9f0a-1dbb5b2b381d",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1327,
+                "inputTokens": 6812,
+                "cacheReadTokens": 5888,
+                "cacheWriteTokens": 0,
+                "outputTokens": 57
+              },
+              {
+                "event": "tool/call",
+                "ms": 1329,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1330,
+                "tool": "replay_document"
+              },
+              {
+                "event": "compression/applied",
+                "ms": 1342,
+                "tool": "replay_document",
+                "beforeCharacters": 3143,
+                "afterCharacters": 1800
+              },
+              {
+                "event": "tool/result",
+                "ms": 1345,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 2618,
+                "inputTokens": 1194,
+                "cacheReadTokens": 12672,
+                "cacheWriteTokens": 0,
+                "outputTokens": 82
+              },
+              {
+                "event": "turn/end",
+                "ms": 2619
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-9e25b6f3-57a1-48ee-9f0a-1dbb5b2b381d",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1977,
+                "inputTokens": 171,
+                "cacheReadTokens": 13824,
+                "cacheWriteTokens": 0,
+                "outputTokens": 128
+              },
+              {
+                "event": "turn/end",
+                "ms": 1979
+              }
+            ]
+          }
+        }
       },
       {
         "id": "msft-2",
@@ -306,7 +521,74 @@
         "cacheRead": 14592,
         "uncachedInput": 193,
         "compression": [],
-        "answer": "40%"
+        "answer": "40%",
+        "trace": {
+          "seed": {
+            "sessionId": "session-e1362dd7-911e-4cd3-bd47-15731076df27",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1411,
+                "inputTokens": 156,
+                "cacheReadTokens": 12544,
+                "cacheWriteTokens": 0,
+                "outputTokens": 52
+              },
+              {
+                "event": "tool/call",
+                "ms": 1413,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1414,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tool/result",
+                "ms": 1424,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 2185,
+                "inputTokens": 2040,
+                "cacheReadTokens": 12672,
+                "cacheWriteTokens": 0,
+                "outputTokens": 26
+              },
+              {
+                "event": "turn/end",
+                "ms": 2186
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-e1362dd7-911e-4cd3-bd47-15731076df27",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1477,
+                "inputTokens": 193,
+                "cacheReadTokens": 14592,
+                "cacheWriteTokens": 0,
+                "outputTokens": 3
+              },
+              {
+                "event": "turn/end",
+                "ms": 1479
+              }
+            ]
+          }
+        }
       },
       {
         "id": "goog-1",
@@ -318,7 +600,74 @@
         "cacheRead": 14592,
         "uncachedInput": 261,
         "compression": [],
-        "answer": "152"
+        "answer": "152",
+        "trace": {
+          "seed": {
+            "sessionId": "session-0fa37024-0726-48de-b282-c25fce207416",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1513,
+                "inputTokens": 6812,
+                "cacheReadTokens": 5888,
+                "cacheWriteTokens": 0,
+                "outputTokens": 50
+              },
+              {
+                "event": "tool/call",
+                "ms": 1515,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1516,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tool/result",
+                "ms": 1523,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 2720,
+                "inputTokens": 2040,
+                "cacheReadTokens": 12672,
+                "cacheWriteTokens": 0,
+                "outputTokens": 96
+              },
+              {
+                "event": "turn/end",
+                "ms": 2721
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-0fa37024-0726-48de-b282-c25fce207416",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1642,
+                "inputTokens": 261,
+                "cacheReadTokens": 14592,
+                "cacheWriteTokens": 0,
+                "outputTokens": 2
+              },
+              {
+                "event": "turn/end",
+                "ms": 1645
+              }
+            ]
+          }
+        }
       },
       {
         "id": "goog-1",
@@ -340,7 +689,81 @@
             "afterCharacters": 1800
           }
         ],
-        "answer": "15.2"
+        "answer": "15.2",
+        "trace": {
+          "seed": {
+            "sessionId": "session-5a42d9ec-5b84-4871-89bf-9b9160c7e3b3",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1759,
+                "inputTokens": 156,
+                "cacheReadTokens": 12544,
+                "cacheWriteTokens": 0,
+                "outputTokens": 55
+              },
+              {
+                "event": "tool/call",
+                "ms": 1761,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1762,
+                "tool": "replay_document"
+              },
+              {
+                "event": "compression/applied",
+                "ms": 1771,
+                "tool": "replay_document",
+                "beforeCharacters": 3148,
+                "afterCharacters": 1800
+              },
+              {
+                "event": "tool/result",
+                "ms": 1773,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 2921,
+                "inputTokens": 1175,
+                "cacheReadTokens": 12672,
+                "cacheWriteTokens": 0,
+                "outputTokens": 81
+              },
+              {
+                "event": "turn/end",
+                "ms": 2922
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-5a42d9ec-5b84-4871-89bf-9b9160c7e3b3",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1575,
+                "inputTokens": 149,
+                "cacheReadTokens": 13824,
+                "cacheWriteTokens": 0,
+                "outputTokens": 48
+              },
+              {
+                "event": "turn/end",
+                "ms": 1576
+              }
+            ]
+          }
+        }
       },
       {
         "id": "goog-2",
@@ -362,7 +785,81 @@
             "afterCharacters": 1800
           }
         ],
-        "answer": "文档内容不含任何财务数据（只重复了采集说明），因此无法根据它给出同比增速百分比。"
+        "answer": "文档内容不含任何财务数据（只重复了采集说明），因此无法根据它给出同比增速百分比。",
+        "trace": {
+          "seed": {
+            "sessionId": "session-7c955ee4-ea1e-48c3-8315-760418d4269f",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1955,
+                "inputTokens": 6812,
+                "cacheReadTokens": 5888,
+                "cacheWriteTokens": 0,
+                "outputTokens": 58
+              },
+              {
+                "event": "tool/call",
+                "ms": 1956,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1958,
+                "tool": "replay_document"
+              },
+              {
+                "event": "compression/applied",
+                "ms": 1969,
+                "tool": "replay_document",
+                "beforeCharacters": 3148,
+                "afterCharacters": 1800
+              },
+              {
+                "event": "tool/result",
+                "ms": 1970,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 3100,
+                "inputTokens": 1196,
+                "cacheReadTokens": 12672,
+                "cacheWriteTokens": 0,
+                "outputTokens": 3
+              },
+              {
+                "event": "turn/end",
+                "ms": 3101
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-7c955ee4-ea1e-48c3-8315-760418d4269f",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1940,
+                "inputTokens": 219,
+                "cacheReadTokens": 13696,
+                "cacheWriteTokens": 0,
+                "outputTokens": 164
+              },
+              {
+                "event": "turn/end",
+                "ms": 1941
+              }
+            ]
+          }
+        }
       },
       {
         "id": "goog-2",
@@ -374,7 +871,74 @@
         "cacheRead": 14592,
         "uncachedInput": 160,
         "compression": [],
-        "answer": "34%"
+        "answer": "34%",
+        "trace": {
+          "seed": {
+            "sessionId": "session-43d9e048-9a22-4cf0-85d1-9b4396d1171b",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 2169,
+                "inputTokens": 156,
+                "cacheReadTokens": 12544,
+                "cacheWriteTokens": 0,
+                "outputTokens": 43
+              },
+              {
+                "event": "tool/call",
+                "ms": 2171,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 2172,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tool/result",
+                "ms": 2178,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 3376,
+                "inputTokens": 2033,
+                "cacheReadTokens": 12672,
+                "cacheWriteTokens": 0,
+                "outputTokens": 3
+              },
+              {
+                "event": "turn/end",
+                "ms": 3378
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-43d9e048-9a22-4cf0-85d1-9b4396d1171b",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1507,
+                "inputTokens": 160,
+                "cacheReadTokens": 14592,
+                "cacheWriteTokens": 0,
+                "outputTokens": 31
+              },
+              {
+                "event": "turn/end",
+                "ms": 1509
+              }
+            ]
+          }
+        }
       },
       {
         "id": "amzn-1",
@@ -386,7 +950,74 @@
         "cacheRead": 14592,
         "uncachedInput": 167,
         "compression": [],
-        "answer": "33.0"
+        "answer": "33.0",
+        "trace": {
+          "seed": {
+            "sessionId": "session-a62f7670-4dae-44c5-bdb4-3c68962b99bd",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1782,
+                "inputTokens": 6812,
+                "cacheReadTokens": 5888,
+                "cacheWriteTokens": 0,
+                "outputTokens": 53
+              },
+              {
+                "event": "tool/call",
+                "ms": 1785,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1786,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tool/result",
+                "ms": 1794,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 2507,
+                "inputTokens": 2040,
+                "cacheReadTokens": 12672,
+                "cacheWriteTokens": 0,
+                "outputTokens": 3
+              },
+              {
+                "event": "turn/end",
+                "ms": 2508
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-a62f7670-4dae-44c5-bdb4-3c68962b99bd",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1685,
+                "inputTokens": 167,
+                "cacheReadTokens": 14592,
+                "cacheWriteTokens": 0,
+                "outputTokens": 68
+              },
+              {
+                "event": "turn/end",
+                "ms": 1686
+              }
+            ]
+          }
+        }
       },
       {
         "id": "amzn-1",
@@ -408,7 +1039,81 @@
             "afterCharacters": 1800
           }
         ],
-        "answer": "330亿美元 = 33 billion dollars. Only numeric answer: 33.33"
+        "answer": "330亿美元 = 33 billion dollars. Only numeric answer: 33.33",
+        "trace": {
+          "seed": {
+            "sessionId": "session-da3e89de-3a4f-4de3-bae6-97009117193f",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1494,
+                "inputTokens": 156,
+                "cacheReadTokens": 12544,
+                "cacheWriteTokens": 0,
+                "outputTokens": 43
+              },
+              {
+                "event": "tool/call",
+                "ms": 1495,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1496,
+                "tool": "replay_document"
+              },
+              {
+                "event": "compression/applied",
+                "ms": 1506,
+                "tool": "replay_document",
+                "beforeCharacters": 3157,
+                "afterCharacters": 1800
+              },
+              {
+                "event": "tool/result",
+                "ms": 1507,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 2607,
+                "inputTokens": 1155,
+                "cacheReadTokens": 12672,
+                "cacheWriteTokens": 0,
+                "outputTokens": 3
+              },
+              {
+                "event": "turn/end",
+                "ms": 2608
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-da3e89de-3a4f-4de3-bae6-97009117193f",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1056,
+                "inputTokens": 178,
+                "cacheReadTokens": 13696,
+                "cacheWriteTokens": 0,
+                "outputTokens": 18
+              },
+              {
+                "event": "turn/end",
+                "ms": 1058
+              }
+            ]
+          }
+        }
       },
       {
         "id": "amzn-2",
@@ -430,7 +1135,81 @@
             "afterCharacters": 1800
           }
         ],
-        "answer": "无法回答：该 replay_document 结果只有重复的采集说明文字，不含任何 AWS 销售额或同比数据，因此无法给出百分比。"
+        "answer": "无法回答：该 replay_document 结果只有重复的采集说明文字，不含任何 AWS 销售额或同比数据，因此无法给出百分比。",
+        "trace": {
+          "seed": {
+            "sessionId": "session-dfd2a122-38da-4af6-8533-100572a5284b",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1720,
+                "inputTokens": 6812,
+                "cacheReadTokens": 5888,
+                "cacheWriteTokens": 0,
+                "outputTokens": 54
+              },
+              {
+                "event": "tool/call",
+                "ms": 1723,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1724,
+                "tool": "replay_document"
+              },
+              {
+                "event": "compression/applied",
+                "ms": 1730,
+                "tool": "replay_document",
+                "beforeCharacters": 3157,
+                "afterCharacters": 1800
+              },
+              {
+                "event": "tool/result",
+                "ms": 1731,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 3111,
+                "inputTokens": 1171,
+                "cacheReadTokens": 12672,
+                "cacheWriteTokens": 0,
+                "outputTokens": 25
+              },
+              {
+                "event": "turn/end",
+                "ms": 3112
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-dfd2a122-38da-4af6-8533-100572a5284b",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 2576,
+                "inputTokens": 213,
+                "cacheReadTokens": 13696,
+                "cacheWriteTokens": 0,
+                "outputTokens": 219
+              },
+              {
+                "event": "turn/end",
+                "ms": 2578
+              }
+            ]
+          }
+        }
       },
       {
         "id": "amzn-2",
@@ -442,7 +1221,74 @@
         "cacheRead": 14720,
         "uncachedInput": 186,
         "compression": [],
-        "answer": "20%"
+        "answer": "20%",
+        "trace": {
+          "seed": {
+            "sessionId": "session-b0578622-8176-411d-9168-ae477aecc2ee",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1836,
+                "inputTokens": 156,
+                "cacheReadTokens": 12544,
+                "cacheWriteTokens": 0,
+                "outputTokens": 43
+              },
+              {
+                "event": "tool/call",
+                "ms": 1838,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1840,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tool/result",
+                "ms": 1851,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 3203,
+                "inputTokens": 2030,
+                "cacheReadTokens": 12672,
+                "cacheWriteTokens": 0,
+                "outputTokens": 163
+              },
+              {
+                "event": "turn/end",
+                "ms": 3204
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-b0578622-8176-411d-9168-ae477aecc2ee",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1245,
+                "inputTokens": 186,
+                "cacheReadTokens": 14720,
+                "cacheWriteTokens": 0,
+                "outputTokens": 26
+              },
+              {
+                "event": "turn/end",
+                "ms": 1246
+              }
+            ]
+          }
+        }
       },
       {
         "id": "longbench-zh-0",
@@ -454,7 +1300,74 @@
         "cacheRead": 18560,
         "uncachedInput": 176,
         "compression": [],
-        "answer": "厦门大学：第十八届年会于2016年11月25日至28日在厦门大学举行，由厦门大学外文学院承办。"
+        "answer": "厦门大学：第十八届年会于2016年11月25日至28日在厦门大学举行，由厦门大学外文学院承办。",
+        "trace": {
+          "seed": {
+            "sessionId": "session-a381849f-c424-42ee-a9a6-cfabce00ea8d",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1782,
+                "inputTokens": 6814,
+                "cacheReadTokens": 5888,
+                "cacheWriteTokens": 0,
+                "outputTokens": 45
+              },
+              {
+                "event": "tool/call",
+                "ms": 1783,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1784,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tool/result",
+                "ms": 1791,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 2773,
+                "inputTokens": 6017,
+                "cacheReadTokens": 12672,
+                "cacheWriteTokens": 0,
+                "outputTokens": 3
+              },
+              {
+                "event": "turn/end",
+                "ms": 2774
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-a381849f-c424-42ee-a9a6-cfabce00ea8d",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1878,
+                "inputTokens": 176,
+                "cacheReadTokens": 18560,
+                "cacheWriteTokens": 0,
+                "outputTokens": 70
+              },
+              {
+                "event": "turn/end",
+                "ms": 1880
+              }
+            ]
+          }
+        }
       },
       {
         "id": "longbench-zh-0",
@@ -476,7 +1389,81 @@
             "afterCharacters": 1800
           }
         ],
-        "answer": "无法确定：该文档只记载了第十七届年会由中国人民大学（苏州校区）承办，未提及第十八届年会的举办学校。"
+        "answer": "无法确定：该文档只记载了第十七届年会由中国人民大学（苏州校区）承办，未提及第十八届年会的举办学校。",
+        "trace": {
+          "seed": {
+            "sessionId": "session-281cce1c-c999-4cf4-809d-c861e65a2450",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1620,
+                "inputTokens": 158,
+                "cacheReadTokens": 12544,
+                "cacheWriteTokens": 0,
+                "outputTokens": 45
+              },
+              {
+                "event": "tool/call",
+                "ms": 1621,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1622,
+                "tool": "replay_document"
+              },
+              {
+                "event": "compression/applied",
+                "ms": 1631,
+                "tool": "replay_document",
+                "beforeCharacters": 9668,
+                "afterCharacters": 1800
+              },
+              {
+                "event": "tool/result",
+                "ms": 1632,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 2557,
+                "inputTokens": 629,
+                "cacheReadTokens": 13184,
+                "cacheWriteTokens": 0,
+                "outputTokens": 3
+              },
+              {
+                "event": "turn/end",
+                "ms": 2559
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-281cce1c-c999-4cf4-809d-c861e65a2450",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1727,
+                "inputTokens": 164,
+                "cacheReadTokens": 13696,
+                "cacheWriteTokens": 0,
+                "outputTokens": 149
+              },
+              {
+                "event": "turn/end",
+                "ms": 1729
+              }
+            ]
+          }
+        }
       },
       {
         "id": "longbench-zh-1",
@@ -498,7 +1485,81 @@
             "afterCharacters": 1800
           }
         ],
-        "answer": "无法回答：该金额位于 replay_document 返回内容中被省略的中间部分，本会话可见的两段内容里都没有出现过去五年地方财政社会保障支出的数据。"
+        "answer": "无法回答：该金额位于 replay_document 返回内容中被省略的中间部分，本会话可见的两段内容里都没有出现过去五年地方财政社会保障支出的数据。",
+        "trace": {
+          "seed": {
+            "sessionId": "session-3668e4f2-0c0f-498c-a97e-387f7a6b3336",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1401,
+                "inputTokens": 6814,
+                "cacheReadTokens": 5888,
+                "cacheWriteTokens": 0,
+                "outputTokens": 45
+              },
+              {
+                "event": "tool/call",
+                "ms": 1403,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1404,
+                "tool": "replay_document"
+              },
+              {
+                "event": "compression/applied",
+                "ms": 1409,
+                "tool": "replay_document",
+                "beforeCharacters": 6620,
+                "afterCharacters": 1800
+              },
+              {
+                "event": "tool/result",
+                "ms": 1411,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 2617,
+                "inputTokens": 1097,
+                "cacheReadTokens": 12672,
+                "cacheWriteTokens": 0,
+                "outputTokens": 3
+              },
+              {
+                "event": "turn/end",
+                "ms": 2618
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-3668e4f2-0c0f-498c-a97e-387f7a6b3336",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 2413,
+                "inputTokens": 244,
+                "cacheReadTokens": 13568,
+                "cacheWriteTokens": 0,
+                "outputTokens": 204
+              },
+              {
+                "event": "turn/end",
+                "ms": 2414
+              }
+            ]
+          }
+        }
       },
       {
         "id": "longbench-zh-1",
@@ -510,7 +1571,74 @@
         "cacheRead": 16384,
         "uncachedInput": 154,
         "compression": [],
-        "answer": "6.5亿元"
+        "answer": "6.5亿元",
+        "trace": {
+          "seed": {
+            "sessionId": "session-022ce5ff-bb46-4154-bf96-28a0e2992d9e",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1758,
+                "inputTokens": 158,
+                "cacheReadTokens": 12544,
+                "cacheWriteTokens": 0,
+                "outputTokens": 54
+              },
+              {
+                "event": "tool/call",
+                "ms": 1760,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1761,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tool/result",
+                "ms": 1770,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 3063,
+                "inputTokens": 3823,
+                "cacheReadTokens": 12672,
+                "cacheWriteTokens": 0,
+                "outputTokens": 3
+              },
+              {
+                "event": "turn/end",
+                "ms": 3064
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-022ce5ff-bb46-4154-bf96-28a0e2992d9e",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1774,
+                "inputTokens": 154,
+                "cacheReadTokens": 16384,
+                "cacheWriteTokens": 0,
+                "outputTokens": 21
+              },
+              {
+                "event": "turn/end",
+                "ms": 1776
+              }
+            ]
+          }
+        }
       },
       {
         "id": "longbench-zh-2",
@@ -522,7 +1650,74 @@
         "cacheRead": 14592,
         "uncachedInput": 146,
         "compression": [],
-        "answer": "二审法院驳回上诉、维持原判，因此赔偿金额沿用一审判决：中国人民财产保险股份有限公司高安支公司向郭光中赔偿医疗费、营养费、住院伙食补助费、护理费、残疾赔偿金、精神抚慰金、交通费和鉴定费合计57081.86元（其中交强险限额内30016.41元，商业第三者责任险限额内承担余款54130.9元的50%即27065.45元）；二审案件受理费50元由人民财保公司负担。"
+        "answer": "二审法院驳回上诉、维持原判，因此赔偿金额沿用一审判决：中国人民财产保险股份有限公司高安支公司向郭光中赔偿医疗费、营养费、住院伙食补助费、护理费、残疾赔偿金、精神抚慰金、交通费和鉴定费合计57081.86元（其中交强险限额内30016.41元，商业第三者责任险限额内承担余款54130.9元的50%即27065.45元）；二审案件受理费50元由人民财保公司负担。",
+        "trace": {
+          "seed": {
+            "sessionId": "session-0859fc91-ef86-4cba-a667-21120baa9873",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1962,
+                "inputTokens": 6814,
+                "cacheReadTokens": 5888,
+                "cacheWriteTokens": 0,
+                "outputTokens": 156
+              },
+              {
+                "event": "tool/call",
+                "ms": 1963,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1964,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tool/result",
+                "ms": 1975,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 3341,
+                "inputTokens": 1898,
+                "cacheReadTokens": 12800,
+                "cacheWriteTokens": 0,
+                "outputTokens": 3
+              },
+              {
+                "event": "turn/end",
+                "ms": 3342
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-0859fc91-ef86-4cba-a667-21120baa9873",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 2629,
+                "inputTokens": 146,
+                "cacheReadTokens": 14592,
+                "cacheWriteTokens": 0,
+                "outputTokens": 270
+              },
+              {
+                "event": "turn/end",
+                "ms": 2631
+              }
+            ]
+          }
+        }
       },
       {
         "id": "longbench-zh-2",
@@ -544,7 +1739,81 @@
             "afterCharacters": 1800
           }
         ],
-        "answer": "二审法院驳回上诉、维持原判，即维持一审确定的赔偿总额人民币57081.86元，其中包含护理费、残疾赔偿金、精神抚慰金、交通费和鉴定费等；案件受理费由相关被告在杨泳的遗产范围内负担。"
+        "answer": "二审法院驳回上诉、维持原判，即维持一审确定的赔偿总额人民币57081.86元，其中包含护理费、残疾赔偿金、精神抚慰金、交通费和鉴定费等；案件受理费由相关被告在杨泳的遗产范围内负担。",
+        "trace": {
+          "seed": {
+            "sessionId": "session-8085e415-bcfc-455d-8f6a-a0ab3285f74f",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1666,
+                "inputTokens": 158,
+                "cacheReadTokens": 12544,
+                "cacheWriteTokens": 0,
+                "outputTokens": 56
+              },
+              {
+                "event": "tool/call",
+                "ms": 1667,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1668,
+                "tool": "replay_document"
+              },
+              {
+                "event": "compression/applied",
+                "ms": 1680,
+                "tool": "replay_document",
+                "beforeCharacters": 3051,
+                "afterCharacters": 1800
+              },
+              {
+                "event": "tool/result",
+                "ms": 1681,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 2747,
+                "inputTokens": 1203,
+                "cacheReadTokens": 12672,
+                "cacheWriteTokens": 0,
+                "outputTokens": 12
+              },
+              {
+                "event": "turn/end",
+                "ms": 2748
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-8085e415-bcfc-455d-8f6a-a0ab3285f74f",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 2486,
+                "inputTokens": 228,
+                "cacheReadTokens": 13696,
+                "cacheWriteTokens": 0,
+                "outputTokens": 205
+              },
+              {
+                "event": "turn/end",
+                "ms": 2487
+              }
+            ]
+          }
+        }
       },
       {
         "id": "longbench-zh-3",
@@ -566,7 +1835,81 @@
             "afterCharacters": 1800
           }
         ],
-        "answer": "郗鉴拒绝了外戚庾亮废黜王导的建议。"
+        "answer": "郗鉴拒绝了外戚庾亮废黜王导的建议。",
+        "trace": {
+          "seed": {
+            "sessionId": "session-c027b2c0-faf0-433e-adc2-e9b226547e15",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1825,
+                "inputTokens": 6814,
+                "cacheReadTokens": 5888,
+                "cacheWriteTokens": 0,
+                "outputTokens": 45
+              },
+              {
+                "event": "tool/call",
+                "ms": 1826,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1828,
+                "tool": "replay_document"
+              },
+              {
+                "event": "compression/applied",
+                "ms": 1834,
+                "tool": "replay_document",
+                "beforeCharacters": 6020,
+                "afterCharacters": 1800
+              },
+              {
+                "event": "tool/result",
+                "ms": 1835,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 3410,
+                "inputTokens": 1523,
+                "cacheReadTokens": 12672,
+                "cacheWriteTokens": 0,
+                "outputTokens": 3
+              },
+              {
+                "event": "turn/end",
+                "ms": 3411
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-c027b2c0-faf0-433e-adc2-e9b226547e15",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1785,
+                "inputTokens": 155,
+                "cacheReadTokens": 14080,
+                "cacheWriteTokens": 0,
+                "outputTokens": 70
+              },
+              {
+                "event": "turn/end",
+                "ms": 1786
+              }
+            ]
+          }
+        }
       },
       {
         "id": "longbench-zh-3",
@@ -578,7 +1921,74 @@
         "cacheRead": 17664,
         "uncachedInput": 164,
         "compression": [],
-        "answer": "郗鉴拒绝了陶侃和外戚庾亮废黜王导的建议。"
+        "answer": "郗鉴拒绝了陶侃和外戚庾亮废黜王导的建议。",
+        "trace": {
+          "seed": {
+            "sessionId": "session-587d25c5-4aff-4e24-8da2-19d002893dd3",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1946,
+                "inputTokens": 158,
+                "cacheReadTokens": 12544,
+                "cacheWriteTokens": 0,
+                "outputTokens": 56
+              },
+              {
+                "event": "tool/call",
+                "ms": 1947,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1948,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tool/result",
+                "ms": 1961,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 2754,
+                "inputTokens": 5092,
+                "cacheReadTokens": 12672,
+                "cacheWriteTokens": 0,
+                "outputTokens": 27
+              },
+              {
+                "event": "turn/end",
+                "ms": 2755
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-587d25c5-4aff-4e24-8da2-19d002893dd3",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 2156,
+                "inputTokens": 164,
+                "cacheReadTokens": 17664,
+                "cacheWriteTokens": 0,
+                "outputTokens": 184
+              },
+              {
+                "event": "turn/end",
+                "ms": 2157
+              }
+            ]
+          }
+        }
       },
       {
         "id": "stress-number",
@@ -590,7 +2000,74 @@
         "cacheRead": 14592,
         "uncachedInput": 228,
         "compression": [],
-        "answer": "MIDDLE-247"
+        "answer": "MIDDLE-247",
+        "trace": {
+          "seed": {
+            "sessionId": "session-12bbd4fa-4943-4f52-bd87-d968d34f4859",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1722,
+                "inputTokens": 6810,
+                "cacheReadTokens": 5888,
+                "cacheWriteTokens": 0,
+                "outputTokens": 51
+              },
+              {
+                "event": "tool/call",
+                "ms": 1723,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1724,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tool/result",
+                "ms": 1735,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 3023,
+                "inputTokens": 2108,
+                "cacheReadTokens": 12672,
+                "cacheWriteTokens": 0,
+                "outputTokens": 3
+              },
+              {
+                "event": "turn/end",
+                "ms": 3024
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-12bbd4fa-4943-4f52-bd87-d968d34f4859",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1512,
+                "inputTokens": 228,
+                "cacheReadTokens": 14592,
+                "cacheWriteTokens": 0,
+                "outputTokens": 22
+              },
+              {
+                "event": "turn/end",
+                "ms": 1513
+              }
+            ]
+          }
+        }
       },
       {
         "id": "stress-number",
@@ -612,7 +2089,81 @@
             "afterCharacters": 1800
           }
         ],
-        "answer": "资料中没有校验编号。"
+        "answer": "资料中没有校验编号。",
+        "trace": {
+          "seed": {
+            "sessionId": "session-7bc1cda0-4072-4ff4-b335-0881a9d8cba3",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1786,
+                "inputTokens": 154,
+                "cacheReadTokens": 12544,
+                "cacheWriteTokens": 0,
+                "outputTokens": 52
+              },
+              {
+                "event": "tool/call",
+                "ms": 1787,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1788,
+                "tool": "replay_document"
+              },
+              {
+                "event": "compression/applied",
+                "ms": 1794,
+                "tool": "replay_document",
+                "beforeCharacters": 3200,
+                "afterCharacters": 1800
+              },
+              {
+                "event": "tool/result",
+                "ms": 1796,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 3168,
+                "inputTokens": 1207,
+                "cacheReadTokens": 12672,
+                "cacheWriteTokens": 0,
+                "outputTokens": 3
+              },
+              {
+                "event": "turn/end",
+                "ms": 3169
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-7bc1cda0-4072-4ff4-b335-0881a9d8cba3",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 2681,
+                "inputTokens": 223,
+                "cacheReadTokens": 13696,
+                "cacheWriteTokens": 0,
+                "outputTokens": 86
+              },
+              {
+                "event": "turn/end",
+                "ms": 2683
+              }
+            ]
+          }
+        }
       },
       {
         "id": "stress-footnote",
@@ -634,7 +2185,81 @@
             "afterCharacters": 1800
           }
         ],
-        "answer": "无法判定：该复述内容中只有重复的采集说明，没有任何关于融资租赁的脚注，因此既不包含也不排除。"
+        "answer": "无法判定：该复述内容中只有重复的采集说明，没有任何关于融资租赁的脚注，因此既不包含也不排除。",
+        "trace": {
+          "seed": {
+            "sessionId": "session-ded7b6d8-5c75-4aa5-ae40-4e0e53ef5a6e",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1636,
+                "inputTokens": 6811,
+                "cacheReadTokens": 5888,
+                "cacheWriteTokens": 0,
+                "outputTokens": 47
+              },
+              {
+                "event": "tool/call",
+                "ms": 1637,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1638,
+                "tool": "replay_document"
+              },
+              {
+                "event": "compression/applied",
+                "ms": 1644,
+                "tool": "replay_document",
+                "beforeCharacters": 3197,
+                "afterCharacters": 1800
+              },
+              {
+                "event": "tool/result",
+                "ms": 1645,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 2368,
+                "inputTokens": 1203,
+                "cacheReadTokens": 12672,
+                "cacheWriteTokens": 0,
+                "outputTokens": 3
+              },
+              {
+                "event": "turn/end",
+                "ms": 2369
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-ded7b6d8-5c75-4aa5-ae40-4e0e53ef5a6e",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 3126,
+                "inputTokens": 227,
+                "cacheReadTokens": 13696,
+                "cacheWriteTokens": 0,
+                "outputTokens": 232
+              },
+              {
+                "event": "turn/end",
+                "ms": 3127
+              }
+            ]
+          }
+        }
       },
       {
         "id": "stress-footnote",
@@ -646,7 +2271,74 @@
         "cacheRead": 14592,
         "uncachedInput": 229,
         "compression": [],
-        "answer": "不包含"
+        "answer": "不包含",
+        "trace": {
+          "seed": {
+            "sessionId": "session-36f079b9-f661-4820-911e-4c6d51892cd4",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1060,
+                "inputTokens": 155,
+                "cacheReadTokens": 12544,
+                "cacheWriteTokens": 0,
+                "outputTokens": 42
+              },
+              {
+                "event": "tool/call",
+                "ms": 1061,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tools/execute",
+                "ms": 1062,
+                "tool": "replay_document"
+              },
+              {
+                "event": "tool/result",
+                "ms": 1067,
+                "error": false
+              },
+              {
+                "event": "model/usage",
+                "ms": 2122,
+                "inputTokens": 2101,
+                "cacheReadTokens": 12672,
+                "cacheWriteTokens": 0,
+                "outputTokens": 3
+              },
+              {
+                "event": "turn/end",
+                "ms": 2123
+              }
+            ]
+          },
+          "resume": {
+            "sessionId": "session-36f079b9-f661-4820-911e-4c6d51892cd4",
+            "events": [
+              {
+                "event": "turn/start",
+                "ms": 0
+              },
+              {
+                "event": "model/usage",
+                "ms": 1151,
+                "inputTokens": 229,
+                "cacheReadTokens": 14592,
+                "cacheWriteTokens": 0,
+                "outputTokens": 3
+              },
+              {
+                "event": "turn/end",
+                "ms": 1152
+              }
+            ]
+          }
+        }
       }
     ],
     "revision": {
@@ -684,7 +2376,74 @@
           "uncachedInput": 174,
           "compression": [],
           "answer": "49.1",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-4c2ce7d1-d823-4e1a-abae-f4cb21915bd1",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2913,
+                  "inputTokens": 156,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 57
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 2915,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 2917,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 2925,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 4286,
+                  "inputTokens": 2045,
+                  "cacheReadTokens": 12672,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 3
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 4286
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-4c2ce7d1-d823-4e1a-abae-f4cb21915bd1",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2107,
+                  "inputTokens": 174,
+                  "cacheReadTokens": 14592,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 35
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 2108
+                }
+              ]
+            }
+          }
         },
         {
           "id": "msft-1",
@@ -708,7 +2467,82 @@
             }
           ],
           "answer": "49.1",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-9de15f46-0397-40c1-a0c3-7044a2ce3dc1",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2402,
+                  "inputTokens": 156,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 43
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 2403,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 2404,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "compression/applied",
+                  "ms": 2411,
+                  "tool": "replay_document",
+                  "strategy": "deduplicate",
+                  "beforeCharacters": 3143,
+                  "afterCharacters": 310
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 2412,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 3778,
+                  "inputTokens": 214,
+                  "cacheReadTokens": 12672,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 12
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 3779
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-9de15f46-0397-40c1-a0c3-7044a2ce3dc1",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 7376,
+                  "inputTokens": 144,
+                  "cacheReadTokens": 12800,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 52
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 7377
+                }
+              ]
+            }
+          }
         },
         {
           "id": "msft-2",
@@ -732,7 +2566,82 @@
             }
           ],
           "answer": "40%",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-48250a3e-1111-447b-a03d-8e0eede93d2b",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 3841,
+                  "inputTokens": 156,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 73
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 3842,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 3843,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "compression/applied",
+                  "ms": 3850,
+                  "tool": "replay_document",
+                  "strategy": "deduplicate",
+                  "beforeCharacters": 3143,
+                  "afterCharacters": 453
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 3851,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 5403,
+                  "inputTokens": 315,
+                  "cacheReadTokens": 12672,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 3
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 5404
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-48250a3e-1111-447b-a03d-8e0eede93d2b",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2154,
+                  "inputTokens": 237,
+                  "cacheReadTokens": 12800,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 3
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 2155
+                }
+              ]
+            }
+          }
         },
         {
           "id": "msft-2",
@@ -745,7 +2654,74 @@
           "uncachedInput": 170,
           "compression": [],
           "answer": "40%",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-0b5c044a-d916-49a0-b4b7-eae0221073c9",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2204,
+                  "inputTokens": 156,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 43
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 2205,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 2206,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 2213,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 3450,
+                  "inputTokens": 2031,
+                  "cacheReadTokens": 12672,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 12
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 3451
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-0b5c044a-d916-49a0-b4b7-eae0221073c9",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2177,
+                  "inputTokens": 170,
+                  "cacheReadTokens": 14592,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 3
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 2179
+                }
+              ]
+            }
+          }
         },
         {
           "id": "goog-1",
@@ -758,7 +2734,74 @@
           "uncachedInput": 168,
           "compression": [],
           "answer": "15.2",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-9693dc9a-b612-43ca-a687-291dfd2df01f",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2499,
+                  "inputTokens": 156,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 50
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 2500,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 2501,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 2507,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 4031,
+                  "inputTokens": 248,
+                  "cacheReadTokens": 14464,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 3
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 4032
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-9693dc9a-b612-43ca-a687-291dfd2df01f",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2470,
+                  "inputTokens": 168,
+                  "cacheReadTokens": 14592,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 55
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 2472
+                }
+              ]
+            }
+          }
         },
         {
           "id": "goog-1",
@@ -782,7 +2825,82 @@
             }
           ],
           "answer": "15.2",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-082fa6a5-58f5-4760-b54a-d2d9d8807f89",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2248,
+                  "inputTokens": 156,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 43
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 2249,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 2251,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "compression/applied",
+                  "ms": 2257,
+                  "tool": "replay_document",
+                  "strategy": "deduplicate",
+                  "beforeCharacters": 3148,
+                  "afterCharacters": 315
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 2258,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 3394,
+                  "inputTokens": 216,
+                  "cacheReadTokens": 12672,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 12
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 3395
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-082fa6a5-58f5-4760-b54a-d2d9d8807f89",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2437,
+                  "inputTokens": 145,
+                  "cacheReadTokens": 12800,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 70
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 2438
+                }
+              ]
+            }
+          }
         },
         {
           "id": "goog-2",
@@ -806,7 +2924,82 @@
             }
           ],
           "answer": "34%",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-94c58790-9ff1-4920-aae4-4a7d210da57c",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2235,
+                  "inputTokens": 156,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 75
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 2237,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 2238,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "compression/applied",
+                  "ms": 2243,
+                  "tool": "replay_document",
+                  "strategy": "deduplicate",
+                  "beforeCharacters": 3148,
+                  "afterCharacters": 458
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 2243,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 3822,
+                  "inputTokens": 319,
+                  "cacheReadTokens": 12672,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 3
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 3823
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-94c58790-9ff1-4920-aae4-4a7d210da57c",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2049,
+                  "inputTokens": 238,
+                  "cacheReadTokens": 12800,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 3
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 2050
+                }
+              ]
+            }
+          }
         },
         {
           "id": "goog-2",
@@ -819,7 +3012,74 @@
           "uncachedInput": 172,
           "compression": [],
           "answer": "34%",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-cadcbff1-3672-492e-8005-f9e481efaf07",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2209,
+                  "inputTokens": 156,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 55
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 2211,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 2212,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 2221,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 3272,
+                  "inputTokens": 2045,
+                  "cacheReadTokens": 12672,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 3
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 3273
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-cadcbff1-3672-492e-8005-f9e481efaf07",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 1870,
+                  "inputTokens": 172,
+                  "cacheReadTokens": 14592,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 3
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 1872
+                }
+              ]
+            }
+          }
         },
         {
           "id": "amzn-1",
@@ -832,7 +3092,74 @@
           "uncachedInput": 232,
           "compression": [],
           "answer": "33",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-809973b4-020b-4c92-bce3-92f61ba8163d",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2276,
+                  "inputTokens": 156,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 43
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 2279,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 2281,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 2296,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 4213,
+                  "inputTokens": 1518,
+                  "cacheReadTokens": 13184,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 78
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 4214
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-809973b4-020b-4c92-bce3-92f61ba8163d",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2183,
+                  "inputTokens": 232,
+                  "cacheReadTokens": 14592,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 2
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 2184
+                }
+              ]
+            }
+          }
         },
         {
           "id": "amzn-1",
@@ -856,7 +3183,82 @@
             }
           ],
           "answer": "33",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-a7ac80d7-045f-4149-9ea1-da4af80af638",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2238,
+                  "inputTokens": 156,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 43
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 2239,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 2240,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "compression/applied",
+                  "ms": 2247,
+                  "tool": "replay_document",
+                  "strategy": "deduplicate",
+                  "beforeCharacters": 3157,
+                  "afterCharacters": 324
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 2248,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 3671,
+                  "inputTokens": 213,
+                  "cacheReadTokens": 12672,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 3
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 3672
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-a7ac80d7-045f-4149-9ea1-da4af80af638",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2470,
+                  "inputTokens": 260,
+                  "cacheReadTokens": 12672,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 26
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 2472
+                }
+              ]
+            }
+          }
         },
         {
           "id": "amzn-2",
@@ -880,7 +3282,82 @@
             }
           ],
           "answer": "20%",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-09745857-a72d-490a-ab5f-92d64cef5f67",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2351,
+                  "inputTokens": 156,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 53
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 2353,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 2355,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "compression/applied",
+                  "ms": 2361,
+                  "tool": "replay_document",
+                  "strategy": "deduplicate",
+                  "beforeCharacters": 3157,
+                  "afterCharacters": 467
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 2362,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 3679,
+                  "inputTokens": 294,
+                  "cacheReadTokens": 12672,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 46
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 3679
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-09745857-a72d-490a-ab5f-92d64cef5f67",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2646,
+                  "inputTokens": 253,
+                  "cacheReadTokens": 12800,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 3
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 2647
+                }
+              ]
+            }
+          }
         },
         {
           "id": "amzn-2",
@@ -893,7 +3370,74 @@
           "uncachedInput": 154,
           "compression": [],
           "answer": "20%",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-d0093be6-ea14-4a81-843a-f4f8085897fb",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2223,
+                  "inputTokens": 156,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 43
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 2224,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 2225,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 2232,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 3462,
+                  "inputTokens": 238,
+                  "cacheReadTokens": 14464,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 3
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 3463
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-d0093be6-ea14-4a81-843a-f4f8085897fb",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2128,
+                  "inputTokens": 154,
+                  "cacheReadTokens": 14592,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 28
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 2130
+                }
+              ]
+            }
+          }
         },
         {
           "id": "longbench-zh-0",
@@ -906,7 +3450,74 @@
           "uncachedInput": 195,
           "compression": [],
           "answer": "厦门大学（由厦门大学外文学院承办）",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-3a89b351-91ef-413e-9cb0-00c5573f1670",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 1918,
+                  "inputTokens": 158,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 54
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 1919,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 1920,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 1929,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 3330,
+                  "inputTokens": 6026,
+                  "cacheReadTokens": 12672,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 13
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 3331
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-3a89b351-91ef-413e-9cb0-00c5573f1670",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2056,
+                  "inputTokens": 195,
+                  "cacheReadTokens": 18560,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 55
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 2057
+                }
+              ]
+            }
+          }
         },
         {
           "id": "longbench-zh-0",
@@ -919,7 +3530,74 @@
           "uncachedInput": 186,
           "compression": [],
           "answer": "第十八届全国美国文学研究会年会在**厦门大学**举办，由厦门大学外文学院承办。",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-5594ed44-2b3d-40bc-b37f-65eae102f740",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2273,
+                  "inputTokens": 158,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 55
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 2274,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 2275,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 2282,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 3643,
+                  "inputTokens": 6027,
+                  "cacheReadTokens": 12672,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 3
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 3644
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-5594ed44-2b3d-40bc-b37f-65eae102f740",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2577,
+                  "inputTokens": 186,
+                  "cacheReadTokens": 18560,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 60
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 2578
+                }
+              ]
+            }
+          }
         },
         {
           "id": "longbench-zh-1",
@@ -932,7 +3610,74 @@
           "uncachedInput": 145,
           "compression": [],
           "answer": "6.5亿元",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-a262d33f-bfc0-4af0-8a61-74540a336107",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2486,
+                  "inputTokens": 158,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 45
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 2488,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 2489,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 2496,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 3923,
+                  "inputTokens": 3302,
+                  "cacheReadTokens": 13184,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 3
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 3924
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-a262d33f-bfc0-4af0-8a61-74540a336107",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 1857,
+                  "inputTokens": 145,
+                  "cacheReadTokens": 16384,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 21
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 1858
+                }
+              ]
+            }
+          }
         },
         {
           "id": "longbench-zh-1",
@@ -945,7 +3690,74 @@
           "uncachedInput": 179,
           "compression": [],
           "answer": "6.5亿元",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-859eb5a9-e6bb-46a1-97bd-332a37f9d65f",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2030,
+                  "inputTokens": 158,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 79
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 2031,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 2032,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 2039,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 3482,
+                  "inputTokens": 3848,
+                  "cacheReadTokens": 12672,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 3
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 3482
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-859eb5a9-e6bb-46a1-97bd-332a37f9d65f",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2287,
+                  "inputTokens": 179,
+                  "cacheReadTokens": 16384,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 5
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 2288
+                }
+              ]
+            }
+          }
         },
         {
           "id": "longbench-zh-2",
@@ -958,7 +3770,74 @@
           "uncachedInput": 201,
           "compression": [],
           "answer": "二审法院未重新确定赔偿数额，判决驳回上诉、维持原判，即维持一审判决第一项：由中国人民财产保险股份有限公司高安支公司向郭光中赔偿医疗费、营养费、住院伙食补助费、护理费、残疾赔偿金、精神抚慰金、交通费和鉴定费合计人民币57081.86元。",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-d553709a-d178-4a8f-aa89-d9872e2d3a02",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2406,
+                  "inputTokens": 158,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 83
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 2407,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 2409,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 2415,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 3672,
+                  "inputTokens": 1953,
+                  "cacheReadTokens": 12672,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 3
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 3673
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-d553709a-d178-4a8f-aa89-d9872e2d3a02",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2961,
+                  "inputTokens": 201,
+                  "cacheReadTokens": 14464,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 153
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 2962
+                }
+              ]
+            }
+          }
         },
         {
           "id": "longbench-zh-2",
@@ -971,7 +3850,74 @@
           "uncachedInput": 163,
           "compression": [],
           "answer": "二审法院驳回上诉、维持原判，即维持一审判决确定的赔偿金额：中国人民财产保险股份有限公司高安支公司于判决生效之日起七日内向郭光中赔偿医疗费、营养费、住院伙食补助费、护理费、残疾赔偿金、精神抚慰金、交通费和鉴定费合计人民币57081.86元；二审案件受理费50元由上诉人负担。",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-abfe175f-ba8e-43f8-835d-1b48331b7986",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 3012,
+                  "inputTokens": 158,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 45
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 3013,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 3014,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 3022,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 4684,
+                  "inputTokens": 1915,
+                  "cacheReadTokens": 12672,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 3
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 4685
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-abfe175f-ba8e-43f8-835d-1b48331b7986",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2702,
+                  "inputTokens": 163,
+                  "cacheReadTokens": 14464,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 220
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 2703
+                }
+              ]
+            }
+          }
         },
         {
           "id": "longbench-zh-3",
@@ -984,7 +3930,74 @@
           "uncachedInput": 257,
           "compression": [],
           "answer": "郗鉴拒绝了外戚庾亮废黜王导的建议；陶侃也曾打算起兵废掉王导，同样因郗鉴反对而未成事。",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-a3221bb3-8dc3-4125-bcf1-4ca5c34f00e3",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2437,
+                  "inputTokens": 158,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 45
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 2438,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 2439,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 2449,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 3999,
+                  "inputTokens": 4313,
+                  "cacheReadTokens": 13440,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 3
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 4000
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-a3221bb3-8dc3-4125-bcf1-4ca5c34f00e3",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2566,
+                  "inputTokens": 257,
+                  "cacheReadTokens": 17536,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 116
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 2568
+                }
+              ]
+            }
+          }
         },
         {
           "id": "longbench-zh-3",
@@ -997,7 +4010,74 @@
           "uncachedInput": 136,
           "compression": [],
           "answer": "郗鉴拒绝的是外戚庾亮提出废黜王导的建议；此外，陶侃当年打算起兵废掉王导，郗鉴也加以反对。",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-1eeefaff-7f6b-4bf2-b80e-74ebd0da253f",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2005,
+                  "inputTokens": 158,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 52
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 2006,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 2007,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 2015,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 3288,
+                  "inputTokens": 5088,
+                  "cacheReadTokens": 12672,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 3
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 3289
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-1eeefaff-7f6b-4bf2-b80e-74ebd0da253f",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2853,
+                  "inputTokens": 136,
+                  "cacheReadTokens": 17664,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 121
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 2854
+                }
+              ]
+            }
+          }
         },
         {
           "id": "stress-number",
@@ -1010,7 +4090,74 @@
           "uncachedInput": 228,
           "compression": [],
           "answer": "MIDDLE-247",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-681597f4-5a0d-4522-988b-8d5e62e90283",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2594,
+                  "inputTokens": 154,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 51
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 2595,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 2596,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 2601,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 3406,
+                  "inputTokens": 2108,
+                  "cacheReadTokens": 12672,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 3
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 3407
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-681597f4-5a0d-4522-988b-8d5e62e90283",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2287,
+                  "inputTokens": 228,
+                  "cacheReadTokens": 14592,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 15
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 2288
+                }
+              ]
+            }
+          }
         },
         {
           "id": "stress-number",
@@ -1034,7 +4181,82 @@
             }
           ],
           "answer": "MIDDLE-247",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-46d7580e-d831-4d46-844b-f042e1e58f25",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2645,
+                  "inputTokens": 154,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 41
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 2646,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 2647,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "compression/applied",
+                  "ms": 2654,
+                  "tool": "replay_document",
+                  "strategy": "deduplicate",
+                  "beforeCharacters": 3200,
+                  "afterCharacters": 324
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 2655,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 4740,
+                  "inputTokens": 234,
+                  "cacheReadTokens": 12672,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 140
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 4741
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-46d7580e-d831-4d46-844b-f042e1e58f25",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2404,
+                  "inputTokens": 155,
+                  "cacheReadTokens": 12928,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 14
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 2406
+                }
+              ]
+            }
+          }
         },
         {
           "id": "stress-footnote",
@@ -1058,7 +4280,82 @@
             }
           ],
           "answer": "不包含",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-9d33f021-df23-4f3d-b1fd-a50d72e80b94",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2625,
+                  "inputTokens": 155,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 42
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 2626,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 2627,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "compression/applied",
+                  "ms": 2634,
+                  "tool": "replay_document",
+                  "strategy": "deduplicate",
+                  "beforeCharacters": 3197,
+                  "afterCharacters": 321
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 2636,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 3845,
+                  "inputTokens": 237,
+                  "cacheReadTokens": 12672,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 12
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 3846
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-9d33f021-df23-4f3d-b1fd-a50d72e80b94",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2128,
+                  "inputTokens": 166,
+                  "cacheReadTokens": 12800,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 22
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 2129
+                }
+              ]
+            }
+          }
         },
         {
           "id": "stress-footnote",
@@ -1071,7 +4368,74 @@
           "uncachedInput": 252,
           "compression": [],
           "answer": "不包含",
-          "factCorrect": true
+          "factCorrect": true,
+          "trace": {
+            "seed": {
+              "sessionId": "session-f12405e7-26a6-4f2d-b930-f0b3dacb27ff",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 2250,
+                  "inputTokens": 155,
+                  "cacheReadTokens": 12544,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 55
+                },
+                {
+                  "event": "tool/call",
+                  "ms": 2251,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tools/execute",
+                  "ms": 2252,
+                  "tool": "replay_document"
+                },
+                {
+                  "event": "tool/result",
+                  "ms": 2260,
+                  "error": false
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 3616,
+                  "inputTokens": 2114,
+                  "cacheReadTokens": 12672,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 13
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 3617
+                }
+              ]
+            },
+            "resume": {
+              "sessionId": "session-f12405e7-26a6-4f2d-b930-f0b3dacb27ff",
+              "events": [
+                {
+                  "event": "turn/start",
+                  "ms": 0
+                },
+                {
+                  "event": "model/usage",
+                  "ms": 1936,
+                  "inputTokens": 252,
+                  "cacheReadTokens": 14592,
+                  "cacheWriteTokens": 0,
+                  "outputTokens": 25
+                },
+                {
+                  "event": "turn/end",
+                  "ms": 1937
+                }
+              ]
+            }
+          }
         }
       ],
       "documents": [
