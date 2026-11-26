@@ -1,0 +1,7 @@
+/.local/
+**/node_modules/
+.env
+.env.*
+!.env.example
+/demo/public/*.mp4
+/demo/src/evidence.json
