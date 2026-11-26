@@ -72,7 +72,9 @@ pwsh -NoProfile -File .\scripts\run-internship.ps1 -Compression -Research -DumpC
 
 ### DSH Chat 中的 B2 压缩开关
 
-Windows 下双击仓库根目录的 [start-b2-demo.cmd](start-b2-demo.cmd)，启动 DSH 原生 Web 并打开默认浏览器。在 Chat 的输入框工具栏点选「关闭」「去重」或「截断」，再点「运行样例」。Chat 显示这次的工具正文，B2 控件显示字符数和中间事实是否保留，Trajectory 和启动窗口保留原有执行记录。切换影响当前会话下一次网页读取。演示使用固定网页与测试模型，无需 API Key。
+Windows 下双击仓库根目录的 [start-b2-demo.cmd](start-b2-demo.cmd)，启动 DSH 原生 Web，使用已配置的 DeepSeek 模型进行正常对话。在 Chat 的输入框工具栏点选「关闭」「去重」或「截断」，切换会影响当前会话下一次 `web_fetch` 读取。
+
+点「固定任务（12）」可逐题查看已保存的两种策略对照、实际回答、输入 token、缓存命中 token 和严格通过结果。点「重跑这一题」会使用同一正式评测脚本和 DeepSeek 模型独立运行开关两组。复跑需要用 `python experiments/prepare.py` 准备固定输入。离线验收可显式执行 `node scripts/start-b2-web.mjs --fixture`。
 
 ```mermaid
 flowchart LR
