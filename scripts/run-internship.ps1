@@ -6,14 +6,17 @@ param(
     [switch]$Reflect,
     [switch]$Fixture,
     [switch]$DumpConfig,
-    [string]$Task
+    [string]$Task,
+    [ValidateSet('deduplicate', 'truncate')]
+    [string]$CompressionStrategy
 )
 $ErrorActionPreference = 'Stop'
 $project = Split-Path -Parent $PSScriptRoot
 $source = Join-Path $project 'upstream/deepseek-harness'
 $profile = if ($Task) { 'headless' } else { 'web' }
 $patches = @('internship')
-if ($Compression) { $patches += 'compression' }
+if ($Compression -or $CompressionStrategy) { $patches += 'compression' }
+if ($CompressionStrategy -eq 'truncate') { $patches += 'compression-web-truncation' }
 if ($Research -or $ReviewPlan -or $Reflect) { $patches += 'research' }
 if ($ReviewPlan -and $Reflect) { $patches += 'research-reviewed' }
 elseif ($ReviewPlan) { $patches += 'research-plan-review' }

@@ -58,12 +58,17 @@ Windows 原生环境随后在本工程的子模块目录验收通过。依赖与
 ```powershell
 pwsh -NoProfile -File .\scripts\run-internship.ps1
 pwsh -NoProfile -File .\scripts\run-internship.ps1 -Compression
+pwsh -NoProfile -File .\scripts\run-internship.ps1 -CompressionStrategy truncate
 pwsh -NoProfile -File .\scripts\run-internship.ps1 -Research
 pwsh -NoProfile -File .\scripts\run-internship.ps1 -ReviewPlan -Reflect
 pwsh -NoProfile -File .\scripts\run-internship.ps1 -Compression -Research -DumpConfig
 ```
 
-要求明确搜索时，在问题中指定 `custom_search_tool`。要求并行研究时，在问题中指定 `parallel_research`。压缩模式在网页读取后合并逐字相同的连续正文行，保留一份原文和精确的重复次数。各段独有内容保持原顺序。比较开关需要新建会话或回到读取文档前，因为工具结果会写入会话。
+要求明确搜索时，在问题中指定 `custom_search_tool`。要求并行研究时，在问题中指定 `parallel_research`。
+
+省略压缩参数时，`web_fetch` 的正文原样进入会话。用 `-Compression` 或 `-CompressionStrategy deduplicate` 开启连续重复行去重。用 `-CompressionStrategy truncate` 切到首尾截断，最多保留 1,800 个字符，包含省略标记。比较三种模式时，每次启动后新建会话读取同一网页，因为工具结果会写入会话。
+
+可以给以上任一启动命令加上 `-Fixture`，在 Web 新会话发送 `fixture web evidence`，用固定网页测试开关。三种模式依次可看到原始重复正文、重复次数标记、以及中段省略标记。两种压缩生效时，终端的 `compression/applied` 记录会打印策略名和压缩前后字符数。
 
 ```mermaid
 flowchart LR
