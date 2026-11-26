@@ -1,0 +1,179 @@
+{
+  "mode": "live",
+  "date": "2026-11-25",
+  "question": "截至2026年11月25日，微软最近一次已发布的季度财报是哪一财季、哪天发布？",
+  "sessionId": "session-6da738cb-7f7b-4584-94d1-6568e9387916",
+  "answer": "## 结论\n\n截至 2026 年 11 月 25 日，微软最近一次已发布的季度财报是 **2027 财年第一季度（FY27 Q1）**，对应**截至 2026 年 9 月 30 日的季度**；该财报于 **2026 年 10 月 28 日（周三）** 发布。\n\n**官方原文链接**：[Earnings Release FY27 Q1 — Press Release & Webcast](https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast)（微软投资者关系网站）\n\n## 依据\n\n微软投资者关系页面上的新闻稿原文写明：\n\n> \"REDMOND, Wash. — **October 28, 2026** — Microsoft Corp. today announced the following results for the **quarter ended September 30, 2026**...\"\n\n同一页的财务数据也与此吻合：\n\n| 项目 | FY27 Q1 | 同比 |\n|---|---|---|\n| 营收 | 922.79 亿美元 | +19% |\n| 营业利润 | 459.15 亿美元 | +21% |\n| 净利润（GAAP） | 366.29 亿美元 | +32% |\n| 摊薄每股收益（GAAP） | 4.92 美元 | +32% |\n| Microsoft Cloud 收入 | 639 亿美元 | +30% |\n\n## 补充说明\n\n- 微软财年从 7 月 1 日开始；**FY27 Q1 覆盖 2026 年 7—9 月**。\n- 由于截至 2026 年 11 月 25 日，FY27 Q2（截至 2026 年 12 月 31 日）的财报尚未发布；按照微软惯例，该财报通常在次年 1 月下旬公布，所以最新一份仍然是 10 月 28 日发布的这份。\n- 搜索结果中还出现了第三方转载报道（如新华网 10 月 29 日稿、PR Newswire 稿件）；这些来源都称这份财报于 10 月 28 日发布，与官方页面一致。不过，建议以微软 IR 官网原文为准。",
+  "query": "Microsoft investor relations fiscal year 2027 first quarter earnings release October 2026",
+  "sources": [
+    {
+      "title": "Microsoft's quarterly revenue rises 19 pct, net income up 32 pct - Microsoft's quarterly revenue rises 19 pct, net income up 32 pct",
+      "url": "http://www.chinaview.cn/northamerica/20261029/29061746213f4880af4736ae11073025/c.html#1",
+      "summary": "# Microsoft's quarterly revenue rises 19 pct, net income up 32 pct Source: Xinhua| 2026-10-29 07:08:30|Editor: huaxia SAN FRANCISCO, Oct. 28 (Xinhua) -- U.S. technology giant Microsoft reported Wednesday that its revenue rose 19 percent year on year to 92.28 billion U.S. dollars in the first quarter of fiscal 2027, driven by strong growth in its cloud computing business. According to the company's earnings report, net income for the quarter ended Sept. 30 increased 32 percent to 36.63 billion dollars from 27.75 billion dollars a year earlier. Operating income climbed 21 percent to 45.92 billio"
+    },
+    {
+      "title": "Microsoft (MSFT) Q1 2027 Earnings Call Transcript & Audio - Microsoft Corporation (MSFT)",
+      "url": "https://stockanalysis.com/stocks/msft/transcripts/718712-q1-2027/#1",
+      "summary": "10 providers, including Advocate Health, Mass General Brigham, Mercy, Intermountain Healthcare, and others, have used our solutions to document over one million encounters each since the beginning of the calendar year. In science, our FDE teams are working with customers to use Discovery to accelerate scientific progress. A great example is Saint-Gobain, which used Discovery to accelerate the development of low-carbon construction materials. Underneath our first-party agentic experience is a common platform. It starts with Foundry, which is becoming an increasingly important driver of our grow"
+    },
+    {
+      "title": "Microsoft earnings press release available on Investor Relations website - Register for Free to get streaming real-time quotes, interactive charts, live options flow, and more",
+      "url": "https://uk.advfn.com/stock-market/NASDAQ/MSFT/share-news/Microsoft-earnings-press-release-available-on-Investor-Relations-website/99580015#1",
+      "summary": "## Microsoft earnings press release available on Investor Relations website ### 28/10/2026 8:06pm ### PR Newswire (US) ... From Oct 2026 to Nov 2026 REDMOND, Wash., Oct. 28, 2026 /PRNewswire/ -- Microsoft Corp. on Wednesday announced that fiscal year 2027 first-quarter financial results are available on its Investor Relations website. The direct link to the earnings press release is https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast. As previously announced, the company will host a conference call at 2:30 p.m. Pacific Time. A live webcast of the call can be acce"
+    }
+  ],
+  "trace": [
+    {
+      "time": 1795614108776,
+      "event": "turn/start",
+      "sessionId": "session-6da738cb-7f7b-4584-94d1-6568e9387916",
+      "seq": 4,
+      "turn": 1
+    },
+    {
+      "time": 1795614108790,
+      "event": "agent/pre-step",
+      "sessionId": "session-6da738cb-7f7b-4584-94d1-6568e9387916",
+      "turn": 1,
+      "step": 1
+    },
+    {
+      "time": 1795614108938,
+      "event": "step/start",
+      "sessionId": "session-6da738cb-7f7b-4584-94d1-6568e9387916",
+      "seq": 6,
+      "turn": 1,
+      "step": 1
+    },
+    {
+      "time": 1795614111672,
+      "event": "model/usage",
+      "sessionId": "session-6da738cb-7f7b-4584-94d1-6568e9387916",
+      "seq": 19,
+      "turn": 1,
+      "step": 1,
+      "inputTokens": 134,
+      "outputTokens": 297,
+      "cacheReadTokens": 12540,
+      "cacheWriteTokens": 0,
+      "totalTokens": 12971
+    },
+    {
+      "time": 1795614111673,
+      "event": "tool/call",
+      "sessionId": "session-6da738cb-7f7b-4584-94d1-6568e9387916",
+      "seq": 20,
+      "turn": 1,
+      "step": 1,
+      "callId": "call_00_SUb19pj58gMi7vh3FHTo5582",
+      "tool": "custom_search_tool"
+    },
+    {
+      "time": 1795614111675,
+      "event": "tools/execute",
+      "sessionId": "session-6da738cb-7f7b-4584-94d1-6568e9387916",
+      "callId": "call_00_SUb19pj58gMi7vh3FHTo5582",
+      "tool": "custom_search_tool"
+    },
+    {
+      "time": 1795614112097,
+      "event": "tool/result",
+      "sessionId": "session-6da738cb-7f7b-4584-94d1-6568e9387916",
+      "seq": 21,
+      "turn": 1,
+      "step": 1,
+      "callId": "call_00_SUb19pj58gMi7vh3FHTo5582",
+      "error": false
+    },
+    {
+      "time": 1795614112105,
+      "event": "agent/pre-step",
+      "sessionId": "session-6da738cb-7f7b-4584-94d1-6568e9387916",
+      "turn": 1,
+      "step": 2
+    },
+    {
+      "time": 1795614112121,
+      "event": "step/start",
+      "sessionId": "session-6da738cb-7f7b-4584-94d1-6568e9387916",
+      "seq": 23,
+      "turn": 1,
+      "step": 2
+    },
+    {
+      "time": 1795614113360,
+      "event": "model/usage",
+      "sessionId": "session-6da738cb-7f7b-4584-94d1-6568e9387916",
+      "seq": 25,
+      "turn": 1,
+      "step": 2,
+      "inputTokens": 735,
+      "outputTokens": 170,
+      "cacheReadTokens": 12928,
+      "cacheWriteTokens": 0,
+      "totalTokens": 13833
+    },
+    {
+      "time": 1795614113361,
+      "event": "tool/call",
+      "sessionId": "session-6da738cb-7f7b-4584-94d1-6568e9387916",
+      "seq": 26,
+      "turn": 1,
+      "step": 2,
+      "callId": "call_00_R0cFbNaxbl9cId6PY4Zn5270",
+      "tool": "web_fetch"
+    },
+    {
+      "time": 1795614113362,
+      "event": "tools/execute",
+      "sessionId": "session-6da738cb-7f7b-4584-94d1-6568e9387916",
+      "callId": "call_00_R0cFbNaxbl9cId6PY4Zn5270",
+      "tool": "web_fetch"
+    },
+    {
+      "time": 1795614113579,
+      "event": "tool/result",
+      "sessionId": "session-6da738cb-7f7b-4584-94d1-6568e9387916",
+      "seq": 27,
+      "turn": 1,
+      "step": 2,
+      "callId": "call_00_R0cFbNaxbl9cId6PY4Zn5270",
+      "error": false
+    },
+    {
+      "time": 1795614113589,
+      "event": "agent/pre-step",
+      "sessionId": "session-6da738cb-7f7b-4584-94d1-6568e9387916",
+      "turn": 1,
+      "step": 3
+    },
+    {
+      "time": 1795614113605,
+      "event": "step/start",
+      "sessionId": "session-6da738cb-7f7b-4584-94d1-6568e9387916",
+      "seq": 29,
+      "turn": 1,
+      "step": 3
+    },
+    {
+      "time": 1795614117367,
+      "event": "model/usage",
+      "sessionId": "session-6da738cb-7f7b-4584-94d1-6568e9387916",
+      "seq": 31,
+      "turn": 1,
+      "step": 3,
+      "inputTokens": 5045,
+      "outputTokens": 675,
+      "cacheReadTokens": 13824,
+      "cacheWriteTokens": 0,
+      "totalTokens": 19544
+    },
+    {
+      "time": 1795614117368,
+      "event": "turn/end",
+      "sessionId": "session-6da738cb-7f7b-4584-94d1-6568e9387916",
+      "seq": 33,
+      "turn": 1
+    }
+  ]
+}

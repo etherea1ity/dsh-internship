@@ -1,0 +1,4 @@
+- id: internship-research
+  config:
+    reviewPlan: true
+    reflect: true

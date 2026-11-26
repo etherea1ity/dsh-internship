@@ -1,0 +1,14 @@
+{
+  "name": "dsh-internship-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "remotion render src/index.tsx InternshipDemo ../artifacts/dsh-demo.mp4 --codec h264 --crf 18"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "remotion": "4.0.547",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  }
+}

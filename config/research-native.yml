@@ -1,0 +1,9 @@
+- id: web
+  config:
+    searchProvider: deepseek-search-api
+    fetchProvider: deepseek-fetch-api
+- id: session-title-llm
+  disabled: true
+- insert:
+    - id: internship-trace
+      name: ../plugins/trace.mjs

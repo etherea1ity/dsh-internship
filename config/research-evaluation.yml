@@ -1,0 +1,3 @@
+- id: internship-research
+  config:
+    mode: parallel-evaluation

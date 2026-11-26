@@ -1,0 +1,10 @@
+{"time":1795615670628,"event":"turn/start","sessionId":"session-135218f9-d495-4773-8645-ad52a10ff57a","seq":4,"turn":1}
+{"time":1795615670641,"event":"agent/pre-step","sessionId":"session-135218f9-d495-4773-8645-ad52a10ff57a","turn":1,"step":1}
+{"time":1795615670777,"event":"step/start","sessionId":"session-135218f9-d495-4773-8645-ad52a10ff57a","seq":6,"turn":1,"step":1}
+{"time":1795615670803,"event":"tool/call","sessionId":"session-135218f9-d495-4773-8645-ad52a10ff57a","seq":17,"turn":1,"step":1,"callId":"call_526418e7cb9c48e294f248c427d3a292","tool":"fixture_evidence"}
+{"time":1795615670804,"event":"tools/execute","sessionId":"session-135218f9-d495-4773-8645-ad52a10ff57a","callId":"call_526418e7cb9c48e294f248c427d3a292","tool":"fixture_evidence"}
+{"time":1795615670814,"event":"compression/applied","sessionId":"session-135218f9-d495-4773-8645-ad52a10ff57a","callId":"call_526418e7cb9c48e294f248c427d3a292","tool":"fixture_evidence","beforeCharacters":3023,"afterCharacters":180}
+{"time":1795615670816,"event":"tool/result","sessionId":"session-135218f9-d495-4773-8645-ad52a10ff57a","seq":19,"turn":1,"step":1,"callId":"call_526418e7cb9c48e294f248c427d3a292","error":false}
+{"time":1795615670822,"event":"agent/pre-step","sessionId":"session-135218f9-d495-4773-8645-ad52a10ff57a","turn":1,"step":2}
+{"time":1795615670834,"event":"step/start","sessionId":"session-135218f9-d495-4773-8645-ad52a10ff57a","seq":21,"turn":1,"step":2}
+{"time":1795615670842,"event":"turn/end","sessionId":"session-135218f9-d495-4773-8645-ad52a10ff57a","seq":24,"turn":1}

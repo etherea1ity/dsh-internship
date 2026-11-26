@@ -1,0 +1,6 @@
+- insert:
+    - id: internship-compression
+      name: ../plugins/compression.mjs
+      config:
+        enabled: true
+        strategy: deduplicate

@@ -1,0 +1,11 @@
+- id: agent-default-model
+  config:
+    provider: internship-fixture
+    model: internship-fixture
+- id: web
+  config:
+    searchProvider: internship-fixture
+    fetchProvider: internship-fixture
+- insert:
+    - id: internship-fixture
+      name: ../experiments/fixture.mjs

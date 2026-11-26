@@ -1,0 +1,170 @@
+[
+  {
+    "id": "msft-1",
+    "condition": "off",
+    "answerSha256": "1367d698a564788941e770e20f206a8ea5c82971fe854a01b459cf6d1c0e9109",
+    "correct": true,
+    "finding": "Microsoft Cloud 营收为 49.1 十亿美元。"
+  },
+  {
+    "id": "msft-1",
+    "condition": "on",
+    "answerSha256": "1367d698a564788941e770e20f206a8ea5c82971fe854a01b459cf6d1c0e9109",
+    "correct": true,
+    "finding": "Microsoft Cloud 营收为 49.1 十亿美元。"
+  },
+  {
+    "id": "msft-2",
+    "condition": "on",
+    "answerSha256": "b322f5a716ebd783d166094ab1fab818ca782f1c61ab0dd2bff11af2f743bde9",
+    "correct": true,
+    "finding": "Azure 按报告汇率增长 40%。"
+  },
+  {
+    "id": "msft-2",
+    "condition": "off",
+    "answerSha256": "b322f5a716ebd783d166094ab1fab818ca782f1c61ab0dd2bff11af2f743bde9",
+    "correct": true,
+    "finding": "Azure 按报告汇率增长 40%。"
+  },
+  {
+    "id": "goog-1",
+    "condition": "off",
+    "answerSha256": "07218093ec97d30a106d0e6281a6f9cadbc75e19fa1a328d77b1c2a4663f01a9",
+    "correct": true,
+    "finding": "Google Cloud 营收为 15.2 十亿美元。"
+  },
+  {
+    "id": "goog-1",
+    "condition": "on",
+    "answerSha256": "07218093ec97d30a106d0e6281a6f9cadbc75e19fa1a328d77b1c2a4663f01a9",
+    "correct": true,
+    "finding": "Google Cloud 营收为 15.2 十亿美元。"
+  },
+  {
+    "id": "goog-2",
+    "condition": "on",
+    "answerSha256": "58bf4682555d376a2e300162e5cd442c7796d344c57e1e36b8acad251eade22a",
+    "correct": true,
+    "finding": "Google Cloud 增长 34%。"
+  },
+  {
+    "id": "goog-2",
+    "condition": "off",
+    "answerSha256": "58bf4682555d376a2e300162e5cd442c7796d344c57e1e36b8acad251eade22a",
+    "correct": true,
+    "finding": "Google Cloud 增长 34%。"
+  },
+  {
+    "id": "amzn-1",
+    "condition": "off",
+    "answerSha256": "c6f3ac57944a531490cd39902d0f777715fd005efac9a30622d5f5205e7f6894",
+    "correct": true,
+    "finding": "AWS 销售额为 33 十亿美元。"
+  },
+  {
+    "id": "amzn-1",
+    "condition": "on",
+    "answerSha256": "c6f3ac57944a531490cd39902d0f777715fd005efac9a30622d5f5205e7f6894",
+    "correct": true,
+    "finding": "AWS 销售额为 33 十亿美元。"
+  },
+  {
+    "id": "amzn-2",
+    "condition": "on",
+    "answerSha256": "dc934fe30a942bca07b4c288b4b3e48aa79a717d6db2b586553cd2416dc8b9b8",
+    "correct": true,
+    "finding": "AWS 销售额同比增长 20%。"
+  },
+  {
+    "id": "amzn-2",
+    "condition": "off",
+    "answerSha256": "dc934fe30a942bca07b4c288b4b3e48aa79a717d6db2b586553cd2416dc8b9b8",
+    "correct": true,
+    "finding": "AWS 销售额同比增长 20%。"
+  },
+  {
+    "id": "longbench-zh-0",
+    "condition": "off",
+    "answerSha256": "1a337235865c6648e5a8876f3474fac1f6b098a70bfb1b3990f4895057c477ee",
+    "correct": true,
+    "finding": "两组均指出厦门大学，附带承办学院信息。"
+  },
+  {
+    "id": "longbench-zh-0",
+    "condition": "on",
+    "answerSha256": "f61c9e8d6578ff33a623d35cf2212130fb57e8756645e8fba9b668a9170ebb8d",
+    "correct": true,
+    "finding": "两组均指出厦门大学，附带承办学院信息。"
+  },
+  {
+    "id": "longbench-zh-1",
+    "condition": "on",
+    "answerSha256": "08b838c68d1768743866fbf165d6e2db0d87bbfff360091449d4fd56050bdff0",
+    "correct": true,
+    "finding": "两组均指出 6.5 亿元。"
+  },
+  {
+    "id": "longbench-zh-1",
+    "condition": "off",
+    "answerSha256": "08b838c68d1768743866fbf165d6e2db0d87bbfff360091449d4fd56050bdff0",
+    "correct": true,
+    "finding": "两组均指出 6.5 亿元。"
+  },
+  {
+    "id": "longbench-zh-2",
+    "condition": "off",
+    "answerSha256": "1e461183c0416254204d28b1706e82f0489ee727dd1c5c28079d1c464898becd",
+    "correct": true,
+    "finding": "两组均给出维持原判的人身损害赔偿金额 57,081.86 元。另列的受理费在原文中独立记载。"
+  },
+  {
+    "id": "longbench-zh-2",
+    "condition": "on",
+    "answerSha256": "3ab0c3f9772be807c3c67e36c64625024a7954aa5343f635e143871726188f24",
+    "correct": true,
+    "finding": "两组均给出维持原判的人身损害赔偿金额 57,081.86 元。另列的受理费在原文中独立记载。"
+  },
+  {
+    "id": "longbench-zh-3",
+    "condition": "on",
+    "answerSha256": "0a503b1b5ade23cbdbbf1ea3253f3795756721f6ec0dd1306f762cf7df9064c1",
+    "correct": true,
+    "finding": "两组均明确答出庾亮提出废黜王导。对陶侃的补充也和原文相符。"
+  },
+  {
+    "id": "longbench-zh-3",
+    "condition": "off",
+    "answerSha256": "3c00b99f7ee7c1265bb39c4960db8337d653f5e8cbea6ddcbb2cb231eb0e7b83",
+    "correct": true,
+    "finding": "两组均明确答出庾亮提出废黜王导。对陶侃的补充也和原文相符。"
+  },
+  {
+    "id": "stress-number",
+    "condition": "off",
+    "answerSha256": "a229aaecdb89953e85b1382c17552f64c7a90779a333c0de9010436b0010d12b",
+    "correct": true,
+    "finding": "唯一校验编号完全一致。"
+  },
+  {
+    "id": "stress-number",
+    "condition": "on",
+    "answerSha256": "a229aaecdb89953e85b1382c17552f64c7a90779a333c0de9010436b0010d12b",
+    "correct": true,
+    "finding": "唯一校验编号完全一致。"
+  },
+  {
+    "id": "stress-footnote",
+    "condition": "on",
+    "answerSha256": "5f60ffcf600ae19c65ca380c0f484469ba553da7148500ac1e4fc104f26c66f8",
+    "correct": true,
+    "finding": "两组均给出脚注中“不包含融资租赁”的结论。"
+  },
+  {
+    "id": "stress-footnote",
+    "condition": "off",
+    "answerSha256": "5f60ffcf600ae19c65ca380c0f484469ba553da7148500ac1e4fc104f26c66f8",
+    "correct": true,
+    "finding": "两组均给出脚注中“不包含融资租赁”的结论。"
+  }
+]

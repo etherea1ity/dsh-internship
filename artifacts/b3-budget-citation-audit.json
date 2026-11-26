@@ -1,0 +1,161 @@
+[
+  {
+    "id": "cloud-finance",
+    "condition": "single",
+    "checks": [
+      {
+        "claim": "Azure 及其他云服务营收按报告汇率同比增加 40%，固定汇率同比增长 39%",
+        "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q1/press-release-webcast",
+        "locator": "Business Highlights · Intelligent Cloud",
+        "supported": true,
+        "core": true
+      },
+      {
+        "claim": "Google Cloud 营收 15,157 百万美元，同比增长 34%",
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000087/googexhibit991q32025.htm",
+        "locator": "财报开头与 Segment Results 的 Google Cloud 行",
+        "supported": true,
+        "core": true
+      },
+      {
+        "claim": "AWS 分部销售额 330 亿美元，同比约增 20%",
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-earnings-q3-2025-report",
+        "locator": "发布稿开头的 AWS 分部销售额与 CEO 说明",
+        "supported": true,
+        "core": true
+      },
+      {
+        "claim": "AWS 经营利润含约 18 亿美元遣散费",
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-earnings-q3-2025-report",
+        "locator": "发布稿开头的集团与分部营业利润说明",
+        "supported": false,
+        "core": false,
+        "note": "18 亿美元为集团合计。AWS 分部确有遣散费，原文未将集团总额分配给 AWS。"
+      }
+    ]
+  },
+  {
+    "id": "cloud-finance",
+    "condition": "parallel",
+    "checks": [
+      {
+        "claim": "Azure 及其他云服务营收按报告汇率同比增加 40%，固定汇率同比增长 39%",
+        "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q1/press-release-webcast",
+        "locator": "Business Highlights · Intelligent Cloud",
+        "supported": true,
+        "core": true
+      },
+      {
+        "claim": "Google Cloud 营收 15,157 百万美元，同比增长 34%",
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000087/googexhibit991q32025.htm",
+        "locator": "财报开头与 Segment Results 的 Google Cloud 行",
+        "supported": true,
+        "core": true
+      },
+      {
+        "claim": "AWS 分部销售额 330 亿美元，同比约增 20%",
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-earnings-q3-2025-report",
+        "locator": "发布稿开头的 AWS 分部销售额与 CEO 说明",
+        "supported": true,
+        "core": true
+      },
+      {
+        "claim": "亚马逊未披露 AWS 分部剔除汇率影响的增速",
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-earnings-q3-2025-report",
+        "verificationUrl": "https://ir.aboutamazon.com/news-release/news-release-details/2025/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
+        "locator": "Amazon IR 补充表 AWS Segment · Net sales -- Y/Y growth, excluding F/X",
+        "supported": false,
+        "core": false,
+        "note": "AWS 分部剔除汇率影响的销售额同比增速披露为 20%。"
+      }
+    ]
+  },
+  {
+    "id": "drb-17",
+    "condition": "single",
+    "checks": [
+      {
+        "claim": "Gartner 预计 2027 年低代码应用平台市场为 165 亿美元，2022–2027 年复合增长率 16.3%",
+        "url": "https://www.gartner.com/en/documents/5459763",
+        "locator": "Key Findings",
+        "supported": true,
+        "core": true
+      },
+      {
+        "claim": "HICSS 研究分析 3 万条 Stack Overflow 帖子，涉及可视化、集成、数据库与数据类型转换等问题",
+        "url": "https://research.vu.nl/en/publications/unveiling-challenges-and-opportunities-in-low-code-development-pl/",
+        "locator": "研究机构存档的论文摘要",
+        "supported": true,
+        "core": true
+      }
+    ]
+  },
+  {
+    "id": "drb-17",
+    "condition": "parallel",
+    "checks": [
+      {
+        "claim": "Gartner 预测 2023 年低代码开发技术市场 269 亿美元，同比增长 19.6%",
+        "url": "https://www.gartner.com/en/newsroom/press-releases/2022-12-13-gartner-forecasts-worldwide-low-code-development-technologies-market-to-grow-20-percent-in-2023",
+        "locator": "2022-12-13 新闻稿前两段，数额为预测",
+        "supported": true,
+        "core": true
+      },
+      {
+        "claim": "Power Platform ALM 环境需包含 Dataverse，Solutions 用于跨环境分发，文档建议以源码管理为事实源",
+        "url": "https://learn.microsoft.com/en-us/power-platform/alm/overview-alm",
+        "locator": "ALM for Power Apps, Power Automate, Microsoft Copilot Studio, and Dataverse",
+        "supported": true,
+        "core": true
+      }
+    ]
+  },
+  {
+    "id": "drb-70",
+    "condition": "single",
+    "checks": [
+      {
+        "claim": "Jakarta Servlet 定义了处理 HTTP 请求和响应的服务端 API",
+        "url": "https://jakarta.ee/specifications/servlet/",
+        "locator": "规范索引页开头",
+        "supported": true,
+        "core": true
+      },
+      {
+        "claim": "Spring IoC 容器根据依赖关系创建和装配 Bean",
+        "url": "https://docs.spring.io/spring-framework/reference/core/beans/introduction.html",
+        "locator": "Introduction to the Spring IoC Container and Beans 开头",
+        "supported": true,
+        "core": true
+      }
+    ]
+  },
+  {
+    "id": "drb-70",
+    "condition": "parallel",
+    "checks": [
+      {
+        "claim": "Servlet 的生命周期由 init、service 和 destroy 构成",
+        "url": "https://raw.githubusercontent.com/jakartaee/servlet/1cd0871c76da693a408bae56b90084e87196633e/spec/src/main/asciidoc/servlet-spec-body.adoc",
+        "locator": "Servlet Life Cycle",
+        "supported": true,
+        "core": true
+      },
+      {
+        "claim": "Spring Boot 支持内嵌 Tomcat、Jetty 或 Undertow，并提供 starter 与自动配置",
+        "url": "https://spring.io/projects/spring-boot",
+        "locator": "Features",
+        "supported": true,
+        "core": true
+      },
+      {
+        "claim": "所引 Servlet 规范支持 Struts 的前端控制器、Action 映射和表单 Bean 细节",
+        "url": "https://raw.githubusercontent.com/jakartaee/servlet/1cd0871c76da693a408bae56b90084e87196633e/spec/src/main/asciidoc/servlet-spec-body.adoc",
+        "locator": "引用文件为 Servlet 规范，检索 Struts 未发现对应章节",
+        "supported": false,
+        "core": false,
+        "note": "这份引用没有提供 Struts 特定的实现证据。"
+      }
+    ]
+  }
+]

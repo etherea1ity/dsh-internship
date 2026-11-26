@@ -1,0 +1,6 @@
+- id: internship-compression
+  config:
+    enabled: true
+    strategy: truncate
+    maxCharacters: 180
+    tools: [fixture_evidence]

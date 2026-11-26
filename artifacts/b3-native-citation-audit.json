@@ -1,0 +1,84 @@
+[
+  {
+    "id": "cloud-finance",
+    "condition": "native",
+    "answerSha256": "ae6136423d5cb90f0e11cfd97a9fa9de8000f2e49a13033c622a30ee7b1951b4",
+    "checks": [
+      {
+        "claim": "Azure 及其他云服务营收同比增长 40%，固定汇率增长 39%",
+        "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q1/press-release-webcast",
+        "supported": true,
+        "core": true,
+        "note": "微软公告 Intelligent Cloud 小节及汇率表。"
+      },
+      {
+        "claim": "Google Cloud 营收 15,157 百万美元，同比增长 34%",
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000087/googexhibit991q32025.htm",
+        "supported": true,
+        "core": true,
+        "note": "分部表列出本期 15,157 和上年同期 11,353。"
+      },
+      {
+        "claim": "AWS 分部销售额约 330 亿美元，同比增长 20%",
+        "url": "https://ir.aboutamazon.com/news-release/news-release-details/2025/Amazon-com-Announces-Third-Quarter-Results/",
+        "supported": true,
+        "core": true,
+        "note": "亚马逊公告首段及分部明细。"
+      }
+    ]
+  },
+  {
+    "id": "drb-17",
+    "condition": "native",
+    "answerSha256": "23a39b68dc60f11f3d06a6034b6ec7102c984a30648a1ce1f7b221d570ca37f6",
+    "checks": [
+      {
+        "claim": "Gartner 预测，到 2026 年低代码工具用户至少 80% 来自正式 IT 部门以外，2021 年为 60%",
+        "url": "https://www.gartner.com/en/newsroom/press-releases/2022-12-13-gartner-forecasts-worldwide-low-code-development-technologies-market-to-grow-20-percent-in-2023",
+        "supported": true,
+        "core": true,
+        "note": "来源是 2022 年发布的预测，报告中须保留预测语气。"
+      },
+      {
+        "claim": "一项综述纳入 226 篇论文，支持低代码提高开发速度，对成本及安全仍有未解问题",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0164121226001263",
+        "supported": true,
+        "core": true,
+        "note": "核对了原始 DSH 运行中 HTTP 200 网页读取所保存的研究摘要。"
+      },
+      {
+        "claim": "OutSystems 委托的 Forrester TEI 报告称样本开发快 60%，三年投资回报率 363%",
+        "url": "https://tei.forrester.com/go/OutSystems/DevelopmentPlatform/index.html?lang=en-us",
+        "verificationUrl": "https://www.outsystems.com/-/media/files/resources/outsystems-tei-infographic.pdf",
+        "supported": true,
+        "core": false,
+        "note": "查同一份 Forrester 研究的发布简报。样本为 6 位受访代表，结果对应合成企业模型。"
+      }
+    ]
+  },
+  {
+    "id": "drb-70",
+    "condition": "native",
+    "answerSha256": "07f4f57161e51148a2fddfd3134f7560855ee71a5916852f4eb11d9d8dad7b0e",
+    "checks": [
+      {
+        "claim": "Servlet 的生命周期包含 init、service 和 destroy",
+        "url": "https://jakarta.ee/learn/docs/jakartaee-tutorial/current/web/servlets/servlets.html",
+        "supported": true,
+        "core": true
+      },
+      {
+        "claim": "Spring Boot 根据依赖自动配置，提供自定义 DataSource 后默认嵌入式数据库配置会退让",
+        "url": "https://docs.spring.io/spring-boot/reference/using/auto-configuration.html",
+        "supported": true,
+        "core": true
+      },
+      {
+        "claim": "Spring IoC 根据构造参数、工厂方法参数或属性装配 Bean 的依赖",
+        "url": "https://docs.spring.io/spring-framework/reference/core/beans/introduction.html",
+        "supported": true,
+        "core": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,123 @@
+[
+  {
+    "id": "cloud-finance",
+    "condition": "single",
+    "checks": [
+      {
+        "claim": "Azure 及其他云服务营收按报告汇率同比增加 40%",
+        "url": "https://www.microsoft.com/en-us/investor/earnings/fy-2026-q1/press-release-webcast",
+        "locator": "Business Highlights / Intelligent Cloud",
+        "supported": true
+      },
+      {
+        "claim": "Google Cloud 营收 15,157 百万美元，同比增长 34%",
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000087/googexhibit991q32025.htm",
+        "locator": "Q3 2025 Financial Highlights / Segment Results",
+        "supported": true
+      },
+      {
+        "claim": "AWS 销售额 330 亿美元，同比增长 20%",
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-earnings-q3-2025-report",
+        "locator": "开头 AWS segment sales 段",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "cloud-finance",
+    "condition": "parallel",
+    "checks": [
+      {
+        "claim": "Azure 及其他云服务营收同比增加 40%，固定汇率增长 39%",
+        "url": "https://microsoft.gcs-web.com/static-files/cc442bf8-de28-4aea-969f-02bbdaec1083",
+        "locator": "Form 8-K 财报附件，第 5 页 Business Highlights",
+        "supported": true
+      },
+      {
+        "claim": "Google Cloud 营收 15,157 百万美元，同比增长约 34%",
+        "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000087/googexhibit991q32025.htm",
+        "locator": "Q3 2025 Financial Highlights / Segment Results",
+        "supported": true
+      },
+      {
+        "claim": "AWS 销售额 33,006 百万美元，同比增长 20%",
+        "url": "https://press.aboutamazon.com/2025/10/amazon-com-announces-third-quarter-results",
+        "locator": "通过 DeepSeek Fetch 读取财报原文，AWS Net sales 行及开头增速段",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "drb-17",
+    "condition": "single",
+    "checks": [
+      {
+        "claim": "Gartner 预测 2029 年低代码开发技术市场为 582 亿美元，复合增长率 14.1%",
+        "url": "https://www.gartner.com/en/documents/7146430",
+        "locator": "2025-11-04 预测摘要",
+        "supported": true
+      },
+      {
+        "claim": "Forrester 的 OutSystems 复合企业模型给出三年 ROI 363%，回收期小于六个月",
+        "url": "https://tei.forrester.com/go/OutSystems/DevelopmentPlatform/index.html?lang=en-us",
+        "verificationUrl": "https://www.outsystems.com/-/media/files/resources/outsystems-tei-infographic.pdf",
+        "locator": "原链接未能直接打开。委托方发布的同一 Forrester 研究摘要，现金流图与回收期",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "drb-17",
+    "condition": "parallel",
+    "checks": [
+      {
+        "claim": "Power Platform Managed Environments 属于高级功能，独立产品的指定许可可包含此权益",
+        "url": "https://learn.microsoft.com/en-us/power-platform/admin/managed-environment-overview",
+        "locator": "首页说明和 Note 的许可段",
+        "supported": true
+      },
+      {
+        "claim": "Gartner 当时预测 2023 年低代码市场 269 亿美元、同比增长 19.6%",
+        "url": "https://www.gartner.com/en/newsroom/press-releases/2022-12-13-gartner-forecasts-worldwide-low-code-development-technologies-market-to-grow-20-percent-in-2023",
+        "locator": "新闻稿开头及表 1，数字是当时的预测",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "drb-70",
+    "condition": "single",
+    "checks": [
+      {
+        "claim": "Jakarta Servlet 规范提供处理 HTTP 请求和响应的服务端 API",
+        "url": "https://jakarta.ee/specifications/servlet/",
+        "locator": "规范索引页开头",
+        "supported": true
+      },
+      {
+        "claim": "Spring Boot 自动配置根据类路径中的依赖配置应用，已有自定义 DataSource 时默认配置让位",
+        "url": "https://docs.spring.io/spring-boot/reference/using/auto-configuration.html",
+        "locator": "开头及 Gradually Replacing Auto-configuration",
+        "supported": true
+      }
+    ]
+  },
+  {
+    "id": "drb-70",
+    "condition": "parallel",
+    "checks": [
+      {
+        "claim": "Spring 的 IoC 容器负责对象装配，通过依赖注入提供对象所需的依赖",
+        "url": "https://docs.spring.io/spring-framework/reference/core/beans/introduction.html",
+        "locator": "Introduction to the Spring IoC Container and Beans 开头",
+        "supported": true
+      },
+      {
+        "claim": "Spring Boot 根据类路径依赖进行自动配置，开发者可以通过定义自己的 bean 替换默认配置",
+        "url": "https://docs.spring.io/spring-boot/reference/using/auto-configuration.html",
+        "locator": "开头及 Gradually Replacing Auto-configuration",
+        "supported": true
+      }
+    ]
+  }
+]

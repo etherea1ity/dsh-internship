@@ -1,0 +1,9 @@
+- id: web
+  config:
+    searchProvider: deepseek-search-api
+    fetchProvider: deepseek-fetch-api
+- insert:
+    - id: internship-search
+      name: ../plugins/search.mjs
+    - id: internship-trace
+      name: ../plugins/trace.mjs

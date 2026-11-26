@@ -1,0 +1,6 @@
+- id: internship-compression
+  config:
+    enabled: true
+    strategy: truncate
+    maxCharacters: 1800
+    tools: [replay_document]

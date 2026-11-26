@@ -1,0 +1,5 @@
+- insert:
+    - id: internship-research
+      name: ../plugins/research.mjs
+      config:
+        mode: single
