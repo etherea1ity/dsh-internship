@@ -4,6 +4,30 @@
 
 [实验报告 Word](DSH%20插件实验报告.docx) · [演示视频 MP4](dsh-demo.mp4) · [AI 编程工作记录](WORKFLOW.md) · [题目 PDF](题目6：DSH插件.pdf)
 
+## 架构与插件挂载点
+
+```mermaid
+---
+config:
+  themeVariables:
+    fontSize: 19px
+  flowchart:
+    nodeSpacing: 28
+    rankSpacing: 46
+---
+flowchart TB
+  Entry["DSH Web 与 headless"] --> Loop["DSH 原生 Agent 循环"]
+  Loop --> A["A · 自定义搜索与事件追踪"]
+  Loop --> B2["B2 · 工具结果投影"]
+  Loop --> B3["B3 · 并行研究"]
+  A --> SearchTrace["搜索 · ctx.tools.register<br/>ctx.web.search 取前三条<br/>日志 · session/event · agent/pre-step<br/>tools/execute"]
+  B2 --> Compress["压缩工具正文<br/>tools/post-execute"]
+  Compress --> Session["写入 tool/result<br/>恢复会话时复用"]
+  B3 --> Plan["ctx.tools.register<br/>Planner 拆成三个主题<br/>可选审纲 · ctx.userQuestions.ask"]
+  Plan --> Workers["三个独立子 Agent<br/>ctx.subagents.startActivation<br/>tools/pre-execute 限制工具额度"]
+  Workers -->|摘要与来源| Writer["Writer 输出 Markdown<br/>可选 Reviewer 复核和重写"]
+```
+
 ## A 真实搜索与事件日志
 
 **问题**　截至 2026 年 11 月 25 日，微软最近一次发布的季度财报是哪一财季，哪天发布？
@@ -34,26 +58,7 @@ turn/start → agent/pre-step → step/start → tool/call → tools/execute →
 
 [真实规划、搜索和写作日志](dsh-internship/artifacts/b3-cloud-budget.trace.jsonl) · [人工审纲和复核验证日志](dsh-internship/artifacts/b3-reviewed-web.trace.jsonl) · [真实模型复核日志](dsh-internship/artifacts/b3-reflection-live.trace.jsonl)
 
-## 架构与插件挂载点
-
-```mermaid
-flowchart LR
-  Entry["DSH Web 与 headless"] --> Loop["DSH 原生 Agent loop"]
-  Loop --> Tools["工具执行"]
-  Tools --> A["A 搜索：ctx.tools.register"] --> Web["ctx.web.search"]
-  Loop --> Trace["A 日志：session/event、agent/pre-step、tools/execute"]
-  Tools --> B2["B2 压缩：tools/post-execute"] --> Session["写入 tool/result · 恢复会话"]
-  Tools --> B3["B3 研究：ctx.tools.register"] --> Plan["Planner"]
-  Plan -->|开启审纲| Gate["人工审纲：ctx.userQuestions.ask"]
-  Gate --> Workers["三个独立子 Agent：ctx.subagents.startActivation"]
-  Plan -->|直接分发| Workers
-  Workers --> Budget["搜索与阅读限额：tools/pre-execute"]
-  Workers -->|摘要与来源| Writer["Writer 生成 Markdown"]
-  Writer -->|开启复核| Review["Reviewer"]
-  Review -->|退回一次| Writer
-  Writer -->|直接返回| Result["工具结果返回根会话"]
-  Review -->|通过| Result
-```
+## 实际启动树与源码
 
 以下是本机运行 `pwsh -NoProfile -File .\scripts\run-internship.ps1 -Compression -Research -DumpConfig` 导出的 Web 插件树简化版。
 
