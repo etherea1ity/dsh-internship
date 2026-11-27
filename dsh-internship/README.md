@@ -78,26 +78,7 @@ Windows 下双击仓库根目录的 [start-b2-demo.cmd](start-b2-demo.cmd)，启
 
 同一个启动入口也提供「B3 研究实验」。在 DSH 中可切换「三题对照」「并行轨迹」「人工审纲」和「自动复核」，查看已保存的三组模型实测、逐题回答与引文抽查，以及两个选做功能的事件记录。
 
-```mermaid
-flowchart LR
-  Web["DSH Web / headless"] --> Loop["原生 Agent loop"]
-  Loop --> Tools["ctx.tools"]
-  Tools --> Search["A · custom_search_tool"]
-  Search --> Provider["ctx.web / DeepSeek Search"]
-  Tools --> Post["B2 · tools/post-execute"]
-  Post --> Session["原生 tool/result · 持久化与 resume"]
-  Tools --> Research["B3 · ctx.tools.register parallel_research"]
-  Research --> Plan["Planner · spawn"]
-  Plan --> Gate["可选人工审纲 · ctx.userQuestions.ask"]
-  Gate --> Workers["三路独立 spawn · tools/pre-execute 限额"]
-  Plan -. 默认直接分发 .-> Workers
-  Workers -->|structure: summary / sources| Writer["Writer · Markdown 与引用"]
-  Writer --> Review["可选 Reviewer · 结构化核验"]
-  Review -->|退回一次| Writer
-  Review -->|通过| Result["根会话工具结果"]
-  Writer -. 默认直接返回 .-> Result
-  Loop --> Trace["A · session/event · agent/pre-step · tools/execute"]
-```
+![DSH 启动装配、核心运行时和插件挂载点](artifacts/dsh-architecture.png)
 
 本机 `--dump-config` 中与课题相关的配置树如下。四个条目均由外部补丁加载。
 

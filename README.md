@@ -6,27 +6,18 @@
 
 ## 架构与插件挂载点
 
-```mermaid
----
-config:
-  themeVariables:
-    fontSize: 19px
-  flowchart:
-    nodeSpacing: 28
-    rankSpacing: 46
----
-flowchart TB
-  Entry["DSH Web 与 headless"] --> Loop["DSH 原生 Agent 循环"]
-  Loop --> A["A · 自定义搜索与事件追踪"]
-  Loop --> B2["B2 · 工具结果投影"]
-  Loop --> B3["B3 · 并行研究"]
-  A --> SearchTrace["搜索 · ctx.tools.register<br/>ctx.web.search 取前三条<br/>日志 · session/event · agent/pre-step<br/>tools/execute"]
-  B2 --> Compress["压缩工具正文<br/>tools/post-execute"]
-  Compress --> Session["写入 tool/result<br/>恢复会话时复用"]
-  B3 --> Plan["ctx.tools.register<br/>Planner 拆成三个主题<br/>可选审纲 · ctx.userQuestions.ask"]
-  Plan --> Workers["三个独立子 Agent<br/>ctx.subagents.startActivation<br/>tools/pre-execute 限制工具额度"]
-  Workers -->|摘要与来源| Writer["Writer 输出 Markdown<br/>可选 Reviewer 复核和重写"]
-```
+![DSH 启动装配、Agent 循环、模型适配、工具执行、持久化与项目插件挂载点](dsh-internship/artifacts/dsh-architecture.png)
+
+图中把 DSH 拆成配置装配、核心运行时和子会话三个部分。Web 与 Headless 共用 `dsh-base` 核心服务。A 通过工具注册和事件钩子接入。B2 在 `tools/post-execute` 转换返回文本，随后才写入 `tool/result`。B3 通过 `ctx.subagents.startActivation` 创建隔离的子会话。章节与扩展点按固定版本的上游文档核对。[Architecture](https://github.com/deepseek-ai/deepseek-harness/blob/d98f5d68519215da48f3002da2cb9c9d2068d81d/docs/architecture.md) · [Cordis Primer](https://github.com/deepseek-ai/deepseek-harness/blob/d98f5d68519215da48f3002da2cb9c9d2068d81d/docs/cordis-primer.md) · [Extension Cookbook](https://github.com/deepseek-ai/deepseek-harness/blob/d98f5d68519215da48f3002da2cb9c9d2068d81d/docs/cookbook/extension-cookbook.md)
+
+## 演示视频看点
+
+| 时间 | 演示内容 |
+| --- | --- |
+| 0:00 | A 的联网问答。左侧 DSH 输入问题并返回回答和官方链接，右侧 PowerShell 显示同一轮搜索的实际事件，剪去了中途等待。 |
+| 0:16 | 在 DSH 切换关闭、去重和截断，打开 12 题总览，再核对两道压力题在三种条件下的已保存回答与轨迹。 |
+| 0:54 | B3 从提交并行研究 Query 到查看对比报告。 |
+| 1:21 | B3 的三组评测、人工审纲和自动复核。 |
 
 ## A 真实搜索与事件日志
 
