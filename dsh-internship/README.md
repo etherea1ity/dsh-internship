@@ -147,7 +147,7 @@ node scripts/export-results.mjs
 
 ## 交付材料
 
-- [最终演示视频](../dsh-demo.mp4)（98 秒。0:04 开始 A 实录，0:24 看 B2 固定题与两例损失，0:48 看 B3 实跑，1:08 看正式对照，1:20 看审纲和复核）
+- [最终浏览器录屏](../dsh-demo.mp4)（约 1 分 48 秒。0:00 看 A 实录，0:16 看 B2 模式切换和两道压力题，0:54 看 B3 实跑，1:21 看正式对照，1:32 看审纲和复核）
 - [实验报告](artifacts/experiment-report.md)与[逐题结果](artifacts/experiment-results.json)
 - [B2 逐题输入节省量](artifacts/b2-token-savings.png)及[B3 子任务时间线](artifacts/b3-research-timeline.png)
 - [云财报复验原始报告](artifacts/b3-cloud-budget.md)、[并行与额度事件](artifacts/b3-cloud-budget.trace.jsonl)和[逐条引文核验](artifacts/b3-budget-citation-audit.json)
