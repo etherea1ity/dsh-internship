@@ -14,7 +14,7 @@
 | `.local/` | 本机运行状态和构建日志，由 Git 忽略 |
 | `scripts/` | Windows 安装、启动、验收和证据导出脚本 |
 | `demo/` | 演示视频的编辑工程 |
-| `WORKFLOW.md` | AI 编程过程与人工验证记录 |
+| `../WORKFLOW.md` | AI 编程过程与人工验证记录 |
 
 ## 从源码启动
 
@@ -147,8 +147,8 @@ node scripts/export-results.mjs
 
 ## 交付材料
 
-- [演示视频](artifacts/dsh-demo.mp4)（95 秒。0:05 开始 A 实录，0:25 看 B2 开关数据，0:43 看 B3 并行，1:08 看三组对照，1:18 看审纲和退回重写）
+- [最终演示视频](../dsh-demo.mp4)（98 秒。0:04 开始 A 实录，0:24 看 B2 固定题与两例损失，0:48 看 B3 实跑，1:08 看正式对照，1:20 看审纲和复核）
 - [实验报告](artifacts/experiment-report.md)与[逐题结果](artifacts/experiment-results.json)
 - [B2 逐题输入节省量](artifacts/b2-token-savings.png)及[B3 子任务时间线](artifacts/b3-research-timeline.png)
 - [云财报复验原始报告](artifacts/b3-cloud-budget.md)、[并行与额度事件](artifacts/b3-cloud-budget.trace.jsonl)和[逐条引文核验](artifacts/b3-budget-citation-audit.json)
-- [实习总结](artifacts/实习总结.md)与 [AI 编程工作记录](WORKFLOW.md)
+- [实习总结](artifacts/实习总结.md)与 [AI 编程工作记录](../WORKFLOW.md)
