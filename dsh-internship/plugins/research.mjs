@@ -8,6 +8,7 @@ export const inject = ['tools', 'subagents', 'llm', 'userQuestions']
 const searchTool = 'custom_search_tool'
 const readTool = 'web_fetch'
 const webTools = [searchTool, readTool]
+const directWebTools = new Set([searchTool, readTool, 'web_search'])
 const cap = 6
 const workerCap = cap / 3
 const string = { type: 'string' }
@@ -21,11 +22,28 @@ const evidenceSchema = object({
 })
 const reviewSchema = object({ accepted: { type: 'boolean' }, issues: string })
 
-export function apply(ctx, config = {}) {
+export function mountResearch(ctx, config = {}, options = {}) {
   const mode = config.mode ?? 'parallel'
   const { reviewPlan, reflect } = config
+  const { isEnabled } = options
   const scopes = new Map()
   const makeQuota = amount => new Map(webTools.map(tool => [tool, amount]))
+
+  if (isEnabled && ctx.systemPrompt) {
+    ctx.systemPrompt.context({
+      name: 'internship-b3-parallel-research',
+      order: 250,
+      interpolate: false,
+      text: ({ session }) => {
+        const id = session?.id
+        if (!id || scopes.has(id) || !isEnabled(id)) return ''
+        return 'Parallel research mode (B3 Deep Research) is ENABLED for this session. '
+          + 'For the user\'s request, directly invoke the `parallel_research` tool with the user\'s question '
+          + 'instead of calling `custom_search_tool`, `web_search`, or `web_fetch` directly. '
+          + 'Present the resulting cited Markdown report clearly to the user.'
+      },
+    })
+  }
 
   ctx.on('agent/created', ({ agent }) => {
     const id = agent.session.id
@@ -47,7 +65,15 @@ export function apply(ctx, config = {}) {
   ctx.on('tools/pre-execute', async (exec, next) => {
     const id = exec.agent?.session.id
     const scope = scopes.get(id)
-    if (!scope) return next()
+    if (!scope) {
+      if (isEnabled && id && isEnabled(id) && directWebTools.has(exec.name)) {
+        return {
+          kind: 'deny',
+          reason: 'Parallel research mode is enabled for this session. Call parallel_research instead of searching or fetching directly.',
+        }
+      }
+      return next()
+    }
     const allowed = scope.tools.includes(exec.name)
       || (exec.name === 'structured_output' && ['planner', 'researcher', 'reviewer'].includes(scope.stage))
     if (!allowed) return { kind: 'deny', reason: 'Tool is unavailable in this research stage.' }
@@ -195,5 +221,9 @@ export function apply(ctx, config = {}) {
           + '\nRewrite instructions:\n' + issues + '\nPrevious draft:\n' + draft, undefined, shortPass)
       }
     },
-  })
+  }, isEnabled ? { when: ({ agent }) => isEnabled(agent.session.id) } : undefined)
+}
+
+export function apply(ctx, config = {}) {
+  mountResearch(ctx, config)
 }

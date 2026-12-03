@@ -1,7 +1,8 @@
 import { readFile } from 'node:fs/promises'
+import { mountResearch } from '../research.mjs'
 
 export const name = 'internship-b3-web'
-export const inject = ['webServer']
+export const inject = ['webServer', 'tools', 'subagents', 'llm', 'userQuestions', 'systemPrompt']
 
 const artifacts = new URL('../../artifacts/', import.meta.url)
 const read = file => readFile(new URL(file, artifacts), 'utf8')
@@ -71,6 +72,32 @@ const payload = JSON.stringify({
 })
 
 export function apply(ctx) {
+  const enabled = new Set()
+  mountResearch(ctx, { reviewPlan: true, reflect: true }, { isEnabled: sessionId => enabled.has(sessionId) })
+
+  ctx.effect(() => ctx.webServer.register({
+    kind: 'exact',
+    path: '/internship/b3/mode',
+    handler(request, response) {
+      const params = new URL(request.url, 'http://localhost').searchParams
+      const sessionId = params.get('session')
+      const state = params.get('enabled')
+      if (!sessionId || !['GET', 'POST'].includes(request.method)
+        || (request.method === 'POST' && !['0', '1', 'true', 'false'].includes(state))) {
+        response.writeHead(400).end()
+        return
+      }
+      if (request.method === 'POST') {
+        if (state === '1' || state === 'true') enabled.add(sessionId)
+        else enabled.delete(sessionId)
+      }
+      response.writeHead(200, {
+        'Content-Type': 'application/json; charset=utf-8',
+        'Cache-Control': 'no-store',
+      }).end(JSON.stringify({ enabled: enabled.has(sessionId) }))
+    },
+  }))
+
   ctx.effect(() => ctx.webServer.register({
     kind: 'exact',
     path: '/internship/b3/evidence',

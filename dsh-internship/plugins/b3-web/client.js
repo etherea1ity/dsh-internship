@@ -228,12 +228,70 @@ window.__ModuleLoader__.load({
           : h(Review, { review: data.review }))
     }
 
-    function Entry() {
+    async function modeStatus(sessionId, enabled) {
+      const query = new URLSearchParams({ session: sessionId })
+      if (enabled !== undefined) query.set('enabled', enabled ? '1' : '0')
+      const response = await fetch('./internship/b3/mode?' + query, { method: enabled === undefined ? 'GET' : 'POST' })
+      if (!response.ok) throw new Error('并行研究开关暂时不可用')
+      return response.json()
+    }
+
+    function Entry({ sessionId, useSession }) {
+      const running = useSession(session => session.running) ?? false
+      const [active, setActive] = useState()
+      const [busy, setBusy] = useState(false)
+      const [error, setError] = useState('')
       const [open, setOpen] = useState(false)
-      return h('div', null,
-        h('button', { type: 'button', onClick: () => setOpen(true), 'aria-haspopup': 'dialog',
-          style: { font: 'inherit', fontSize: '12px', padding: '2px 7px', cursor: 'pointer',
-            border: '1px solid var(--dsw-alias-border-l2)', borderRadius: 'var(--dsw-radius-xs)' } }, 'B3 研究实验'),
+
+      useEffect(() => {
+        let current = true
+        modeStatus(sessionId).then(
+          value => { if (current) { setActive(Boolean(value.enabled)); setError('') } },
+          failure => { if (current) setError(failure.message) },
+        )
+        return () => { current = false }
+      }, [sessionId, running])
+
+      async function toggle() {
+        setBusy(true)
+        setError('')
+        try {
+          const result = await modeStatus(sessionId, !active)
+          setActive(Boolean(result.enabled))
+        } catch (failure) {
+          setError(failure.message)
+        } finally {
+          setBusy(false)
+        }
+      }
+
+      return h('div', {
+        'data-b3-controls': '', role: 'group', 'aria-label': 'B3 并行研究',
+        style: { display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: '5px', fontSize: '12px' },
+      },
+        h('button', {
+          type: 'button',
+          onClick: toggle,
+          disabled: busy || running || active === undefined,
+          'aria-pressed': Boolean(active),
+          title: '开启后自动走 B3 全流程：拆纲 → 人工审纲 → 三路并行研究 → 撰稿 → 自动复核',
+          style: {
+            font: 'inherit', fontSize: '12px', padding: '2px 7px', cursor: 'pointer',
+            borderRadius: 'var(--dsw-radius-xs)',
+            border: '1px solid ' + (active ? 'var(--dsw-alias-state-business-primary)' : 'var(--dsw-alias-border-l2)'),
+            background: active ? 'var(--dsw-alias-state-business-tertiary)' : 'none',
+            color: active ? 'var(--dsw-alias-state-business-primary)' : 'inherit',
+            fontWeight: active ? 650 : 400,
+          },
+        }, active ? '并行研究 · 开' : '并行研究'),
+        h('button', {
+          type: 'button', onClick: () => setOpen(true), 'aria-haspopup': 'dialog',
+          style: {
+            font: 'inherit', fontSize: '12px', padding: '2px 7px', cursor: 'pointer',
+            border: '1px solid var(--dsw-alias-border-l2)', borderRadius: 'var(--dsw-radius-xs)',
+          },
+        }, 'B3 研究实验'),
+        error ? h('span', { role: 'status', style: { color: 'var(--dsw-alias-label-secondary)' } }, error) : null,
         open ? h(Dashboard, { onClose: () => setOpen(false) }) : null)
     }
 
@@ -241,7 +299,8 @@ window.__ModuleLoader__.load({
     return {
       inject: ['slots'],
       apply(ctx) {
-        ctx.slots.inject(dock, () => ctx.slots.register({ name: dock, id: 'internship-b3', order: 7 }, () => h(Entry)))
+        ctx.slots.inject(dock, () => ctx.slots.register({ name: dock, id: 'internship-b3', order: 7 },
+          props => h(Entry, { ...props, key: props.sessionId })))
       },
     }
   },
